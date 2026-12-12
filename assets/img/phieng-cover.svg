@@ -6,7 +6,7 @@
   <circle cx="42" cy="38" r="4.5" fill="#FF5F56"/>
   <circle cx="58" cy="38" r="4.5" fill="#FFBD2E"/>
   <circle cx="74" cy="38" r="4.5" fill="#27C93F"/>
-  <text x="96" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">omar@mumbai — phieng / brutal</text>
+  <text x="96" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">omar@mumbai: phieng / brutal</text>
 
   <text x="44" y="94" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#3DDC97">$</text>
   <text x="62" y="94" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#E7E9EC">cargo test --release -p phieng --test brutal</text>

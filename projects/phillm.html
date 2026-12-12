@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PhiLLM-School — Omar Ansari</title>
-  <meta name="description" content="Case study: a 9.1B-parameter sparse mixture-of-experts math model trained from scratch to run on a 6 GB laptop GPU.">
+  <title>PhiLLM-School | Omar Ansari</title>
+  <meta name="description" content="How PhiLLM-School, a 9.1B-parameter mixture-of-experts math model, runs on a 6 GB laptop GPU.">
   <link rel="canonical" href="https://muhammadomaransari.github.io/projects/phillm.html">
   <meta name="theme-color" content="#0b0d10">
   <script>document.documentElement.classList.add("js");</script>
   <meta property="og:type" content="article">
-  <meta property="og:title" content="PhiLLM-School — case study">
-  <meta property="og:description" content="9.108B total parameters, 264.4M active per token, 111 routed experts — on a 6 GB laptop GPU.">
+  <meta property="og:title" content="PhiLLM-School | Case study">
+  <meta property="og:description" content="A 9.1B-parameter mixture-of-experts math model that runs on a 6 GB laptop GPU.">
   <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="../index.html#projects">projects</a>
         <a href="../index.html#about">about</a>
-        <a href="../index.html#experiments">experiments</a>
+        <a href="../index.html#experiments">earlier</a>
         <a href="../index.html#experience">experience</a>
         <a href="../index.html#contact">contact</a>
         <a class="nav-resume" href="../assets/resume.pdf">resume ↓</a>
@@ -46,12 +46,12 @@
         <a class="back-link" href="../index.html#projects">← all projects</a>
         <p class="kicker">01 // machine learning</p>
         <h1>PhiLLM-School</h1>
-        <p class="case-lede">A 9.1B-parameter sparse mixture-of-experts math model, trained from scratch and small enough to run on a 6 GB laptop GPU.</p>
+        <p class="case-lede">PhiLLM-School is a 9.1B-parameter mixture-of-experts language model for math problems. It runs on a 6 GB laptop GPU because only a small part of the model is active at a time.</p>
 
         <dl class="case-meta">
-          <div><dt>Role</dt><dd>Design · training · inference</dd></div>
+          <div><dt>Role</dt><dd>Design, training, and inference</dd></div>
           <div><dt>Timeline</dt><dd>2026</dd></div>
-          <div><dt>Stack</dt><dd>PyTorch · MoE · Tokenizers</dd></div>
+          <div><dt>Stack</dt><dd>PyTorch, MoE, Tokenizers</dd></div>
           <div><dt>Status</dt><dd>Model card published</dd></div>
         </dl>
 
@@ -64,7 +64,7 @@
 
     <figure class="case-hero container">
       <img src="../assets/img/phillm-architecture.svg" alt="Diagram: tokens pass through a frozen shared trunk and a router, which selects two of 111 routed experts plus an always-on shared expert.">
-      <figcaption>Frozen trunk, always-on shared expert, 111 routed experts — two active per token.</figcaption>
+      <figcaption>The trunk and the shared expert are always active. The router selects two of the 111 experts for each token.</figcaption>
     </figure>
 
     <div class="case-body container">
@@ -74,28 +74,28 @@
         <div class="stat"><b>111</b><span>routed experts</span></div>
       </div>
 
-      <h2>01 // the problem</h2>
-      <p>Most "from-scratch LLM" projects are either thin wrappers around an API or small dense models that never leave a notebook. The interesting constraint isn't parameter count — it's the memory budget. Could a model with a 9-billion-parameter footprint actually run on the 6 GB GPU in a laptop?</p>
-      <p>Sparse mixture-of-experts makes that trade possible: keep a large total parameter count on disk, but activate only a small slice per token. PhiLLM-School is an attempt to build that stack end to end — tokenizer, architecture, router, training data, evaluation, and inference.</p>
+      <h2>01 // problem</h2>
+      <p>The idea for PhiLLM-School came from a hardware limit. I wanted to run a large model on the 6 GB GPU in my laptop, so I kept most of the weights out of memory.</p>
+      <p>The model uses sparse mixture-of-experts. It has 9.108B parameters in total, but only 264.4M are active for each token. The rest of the project was building the tokenizer, training data, router, evaluation, and inference code around that design.</p>
 
-      <h2>02 // the build</h2>
+      <h2>02 // how it works</h2>
       <ul>
         <li><strong>Frozen shared trunk</strong> with an always-on shared expert, plus <strong>111 routed expert columns</strong>.</li>
         <li><strong>Top-2 routing</strong>: only the trunk, shared expert, router, and the two selected experts are loaded at inference time.</li>
         <li><strong>Digit-split BPE tokenizer</strong> with a 1,109-token vocabulary, designed for arithmetic rather than natural language.</li>
-        <li><strong>100% synthetic, verifier-checked training data</strong> — every example has a machine-checkable answer.</li>
+        <li><strong>Synthetic, verifier-checked training data</strong>, so every example has a machine-checkable answer.</li>
         <li><strong>Memory-mapped expert weights</strong>, so the full expert set does not need to sit in VRAM at once.</li>
         <li><strong>512-token context</strong>, bfloat16 inference, Apache-2.0 model license.</li>
       </ul>
 
       <figure class="case-figure">
         <img src="../assets/img/phillm-evals.svg" alt="Bar chart: 97.57% in-distribution, 99.37% tool-assisted, 93.09% paraphrased, 90.86% out-of-distribution exact match.">
-        <figcaption>Exact match on synthetic-template probes. These are not GSM8K, MATH, AMC, or AIME scores.</figcaption>
+        <figcaption>These are synthetic-template probes, not GSM8K, MATH, AMC, or AIME.</figcaption>
       </figure>
 
-      <h2>03 // the hard part</h2>
-      <p>The hard part is not fitting a transformer into a file — it is making routing and memory behave at the same time. Every token needs a router decision, two expert loads, and a merge, while the expert set stays mostly on disk. The loading path, the router, and the cache policy all have to agree on what "active" means.</p>
-      <p>On the quality side, the honest weak spot is out-of-distribution routing. On the shifted-difficulty probe, top-1 routing accuracy falls to <strong>33.3%</strong>, even though the final answer accuracy stays at 90.86%. The router learned the synthetic template distribution more than the underlying arithmetic.</p>
+      <h2>03 // what was difficult</h2>
+      <p>Routing was the main difficulty. Each token needs a router decision, two expert loads, and a merge, while most of the expert weights remain on disk. The loading path and the router have to agree on what "active" means, and mistakes in that area are hard to notice because the model still produces output.</p>
+      <p>Out-of-distribution routing is the weakest part of the model. On the shifted-difficulty probe, top-1 routing accuracy is <strong>33.3%</strong>, although final answer accuracy is 90.86%. The router seems to have learned the synthetic templates more than the underlying arithmetic.</p>
 
       <h2>04 // results</h2>
       <table class="case-table">
@@ -109,18 +109,18 @@
           <tr><td>OOD difficulty-shifted</td><td class="num">90.86%</td></tr>
         </tbody>
       </table>
-      <p>Inference fits in the 6 GB laptop-GPU class. The release keeps only the trunk, shared expert, router, and top-2 experts loaded, with expert weights memory-mapped from disk.</p>
+      <p>Inference fits in the 6 GB laptop GPU class. At runtime the release keeps only the trunk, shared expert, router, and two selected experts loaded, with expert weights memory-mapped from disk.</p>
 
       <h2>05 // limitations</h2>
       <ul>
-        <li>Synthetic-template math only — not a general-purpose model, and not comparable to public math benchmarks.</li>
-        <li>OOD routing is weak: 33.3% top-1 on the shifted-difficulty probe.</li>
+        <li>The model is trained on synthetic-template math only. It is not a general-purpose model and is not comparable to public math benchmarks.</li>
+        <li>Out-of-distribution routing is weak. Top-1 accuracy is 33.3% on the shifted-difficulty probe.</li>
         <li>No safety tuning. Not suitable for high-stakes decisions.</li>
         <li>Independent project; not affiliated with Microsoft or the Phi model family.</li>
       </ul>
 
-      <h2>06 // next</h2>
-      <p>Better routing under distribution shift, longer context, and an evaluation harness that can be compared against public math benchmarks without hiding the synthetic-template gap.</p>
+      <h2>06 // next steps</h2>
+      <p>I would like to improve routing when the questions don't look like the training data, and try a longer context. I also want an evaluation harness that can be compared with public math benchmarks without hiding the synthetic-template gap.</p>
     </div>
 
     <nav class="case-nav container" aria-label="Project navigation">
@@ -132,7 +132,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>© <span id="year">2026</span> Omar Ansari</span>
-      <span>Built with HTML/CSS · no frameworks</span>
+      <span>Built with HTML and CSS. No frameworks.</span>
       <span>Mumbai, India</span>
     </div>
   </footer>

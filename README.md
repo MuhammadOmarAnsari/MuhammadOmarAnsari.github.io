@@ -42,7 +42,6 @@ Search for these before launch:
 - `[School name]`, `[Board]`, `[Class 12 result]`, `[Class 10 result]` in `resume.html`
 - `[Hackathon / competition]`, `[Club / leadership role]`, `[Award / certification]` in `index.html`
 - The three lorem-ipsum timeline paragraphs in `index.html`
-- `[intake]` wording if the contact section changes
 
 Then regenerate the PDF: serve the folder (`python -m http.server 8000`), open
 `http://localhost:8000/resume.html`, and click **Save as PDF**. The page is already

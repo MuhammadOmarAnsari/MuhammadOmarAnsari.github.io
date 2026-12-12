@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PhiEng — Omar Ansari</title>
-  <meta name="description" content="Case study: a deterministic 2D/3D rigid-body physics engine with SPH fluids, a Rust core, a mirrored C# implementation, and a C ABI.">
+  <title>PhiEng | Omar Ansari</title>
+  <meta name="description" content="How PhiEng keeps a 2D and 3D physics engine deterministic across Windows and Linux.">
   <link rel="canonical" href="https://muhammadomaransari.github.io/projects/phieng.html">
   <meta name="theme-color" content="#0b0d10">
   <script>document.documentElement.classList.add("js");</script>
   <meta property="og:type" content="article">
-  <meta property="og:title" content="PhiEng — case study">
-  <meta property="og:description" content="Bit-exact determinism, 13/13 brutal tests, and byte-identical physics readings on Windows and Linux.">
+  <meta property="og:title" content="PhiEng | Case study">
+  <meta property="og:description" content="A deterministic physics engine with a Rust core, a C# version, and a C ABI.">
   <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="../index.html#projects">projects</a>
         <a href="../index.html#about">about</a>
-        <a href="../index.html#experiments">experiments</a>
+        <a href="../index.html#experiments">earlier</a>
         <a href="../index.html#experience">experience</a>
         <a href="../index.html#contact">contact</a>
         <a class="nav-resume" href="../assets/resume.pdf">resume ↓</a>
@@ -46,13 +46,13 @@
         <a class="back-link" href="../index.html#projects">← all projects</a>
         <p class="kicker">02 // systems</p>
         <h1>PhiEng</h1>
-        <p class="case-lede">A deterministic 2D/3D rigid-body physics engine with SPH fluids — Rust core, mirrored C# implementation, and a C ABI.</p>
+        <p class="case-lede">PhiEng is a 2D and 3D physics engine with SPH fluids. The core is written in Rust, with a C# version that follows the same algorithms and a C ABI for P/Invoke. The main goal is for the same scene to produce the same result every time.</p>
 
         <dl class="case-meta">
-          <div><dt>Role</dt><dd>Engine · implementation · tests</dd></div>
+          <div><dt>Role</dt><dd>Engine, implementation, and tests</dd></div>
           <div><dt>Timeline</dt><dd>2026</dd></div>
-          <div><dt>Stack</dt><dd>Rust · C# · C ABI</dd></div>
-          <div><dt>Status</dt><dd>v0.5.0-dev · source public</dd></div>
+          <div><dt>Stack</dt><dd>Rust, C#, and C ABI</dd></div>
+          <div><dt>Status</dt><dd>v0.5.0-dev, source public</dd></div>
         </dl>
 
         <div class="verify">
@@ -65,7 +65,7 @@
 
     <figure class="case-hero container">
       <img src="../assets/img/phieng-crates.svg" alt="Map of the PhiEng workspace: math, collision, broadphase, electromagnetics, quantum, dynamics, and engine crates, with a C# mirror and a C ABI.">
-      <figcaption>Seven Rust crates, a mirrored C# implementation, and a C ABI for P/Invoke.</figcaption>
+      <figcaption>Seven Rust crates, a C# version of the same algorithms, and a C ABI.</figcaption>
     </figure>
 
     <div class="case-body container">
@@ -75,28 +75,28 @@
         <div class="stat"><b>20,000</b><span>steps at 10,000:1 mass ratio</span></div>
       </div>
 
-      <h2>01 // the problem</h2>
-      <p>Physics engines are allowed to be "close enough" — run the same scene twice and floating-point drift, hash-map iteration order, or platform math libraries can produce different trajectories. That is fine for a game, and fatal for anything that needs replay, rollback, or a trustworthy regression test.</p>
-      <p>PhiEng treats determinism as a feature rather than an accident: same scene, same tick count, identical bytes. The engine also had to stay usable from more than one language, which is why the Rust core is mirrored in C# and exposed through a C ABI.</p>
+      <h2>01 // problem</h2>
+      <p>Physics engines usually allow small differences between runs. Floating-point drift, hash-map order, and platform math functions can all change the result. For a game that is usually fine, but for replays, rollback, or regression tests it is a problem.</p>
+      <p>PhiEng is built to avoid that. The same scene, run for the same number of steps, should produce the same output on every platform. That requirement affects the math library, the broadphase, the solver, and the snapshot format.</p>
 
-      <h2>02 // the build</h2>
+      <h2>02 // how it works</h2>
       <ul>
         <li><strong>Seven-crate Rust workspace</strong>: math, collision, broadphase, electromagnetics, quantum, dynamics, and the umbrella engine.</li>
-        <li><strong>Collision</strong>: 2D SAT; 3D SAT for box–box, analytic paths for spheres, GJK/EPA for capsules and convex hulls, and contact generation.</li>
+        <li><strong>Collision</strong>: 2D SAT; 3D SAT for box-box, analytic paths for spheres, GJK/EPA for capsules and convex hulls, and contact generation.</li>
         <li><strong>Tiered broadphase</strong>: brute force, spatial hash, dynamic AABB tree, and a hybrid auto-select mode.</li>
         <li><strong>Dynamics</strong>: sequential-impulse solver, 2D joints, materials, and versioned snapshots that load v3 through v17.</li>
         <li><strong>Extras</strong>: SPH fluids, Coulomb/Lorentz electromagnetics, quantum states and gates.</li>
-        <li><strong>C# mirror</strong> tracking the Rust algorithms iteration-for-iteration, plus a C ABI (<code>phieng_world_*</code>, <code>phieng_world3_*</code>).</li>
+        <li><strong>C# version</strong> that follows the Rust algorithms iteration for iteration, plus a C ABI (<code>phieng_world_*</code>, <code>phieng_world3_*</code>).</li>
       </ul>
 
       <figure class="case-figure">
         <img src="../assets/img/phieng-bench.svg" alt="Terminal output showing 13 brutal stress tests passing and byte-identical physics readings between Windows x64 and Linux x64.">
-        <figcaption>The brutal suite runs in release mode and reports physics readings, not just pass/fail.</figcaption>
+        <figcaption>The brutal suite runs in release mode. It prints physics readings, not just pass or fail.</figcaption>
       </figure>
 
-      <h2>03 // the hard part</h2>
-      <p>Bit-exact determinism is a chain of small decisions. The rigid-body core never calls the platform math library: <code>atan2</code>, <code>sin</code>, and <code>cos</code> are built from IEEE-exact operations so trajectories match on every OS and CPU. Hash-map iteration order was removed from the broadphase because it made results depend on insertion history. Snapshots are versioned and fuzzed so an old file can never be silently misparsed.</p>
-      <p>The collision path needed its own discipline. EPA only starts from a strictly containing tetrahedron — origin and every opposite vertex bounded off every face by <code>1e-4</code> — and returns no contact rather than a guessed depth for grazing overlaps. On the solver side, capping the Baumgarte bias at 2.0 m/s cut deep-overlap ejection from 10.7 m/s to 2.0 m/s while leaving shallow contacts bit-identical.</p>
+      <h2>03 // what was difficult</h2>
+      <p>Determinism came down to a number of small decisions. The engine does not call the platform's <code>sin</code>, <code>cos</code>, or <code>atan2</code>. Those functions are built from IEEE-exact operations instead, so the same scene follows the same path on Windows and Linux. Hash-map iteration was also removed from the broadphase, because the order in which bodies were inserted could change the result. Snapshot files are versioned and fuzzed, so an old file either loads correctly or is rejected.</p>
+      <p>The collision code needed its own rules. EPA only starts from a strictly containing tetrahedron, with the origin and every opposite vertex bounded off every face by <code>1e-4</code>. If it cannot find one, it returns no contact instead of guessing a depth. On the solver side, capping the Baumgarte bias at 2.0 m/s reduced deep-overlap ejection from 10.7 m/s to 2.0 m/s, and shallow contacts stayed bit-identical.</p>
 
       <h2>04 // results</h2>
       <table class="case-table">
@@ -111,17 +111,17 @@
           <tr><td>Cross-platform parity</td><td class="num">Windows == Linux, byte-identical</td></tr>
         </tbody>
       </table>
-      <p>Thermal, nuclear, fuzzing, and tier-performance suites were also run on both Windows x64 and Linux x64. Every physics reading matched byte-for-byte; only wall-clock timings differed.</p>
+      <p>Thermal, nuclear, fuzzing, and tier-performance suites were also run on Windows x64 and Linux x64. Every physics reading matched byte for byte. Only the wall-clock timings differed.</p>
 
       <h2>05 // limitations</h2>
       <ul>
-        <li>Mesh-vs-mesh stacking sinks: the GJK catch-all emits one support-midpoint contact per pair, so six stacked convex-mesh boxes end as a pile at <code>y≈-0.02</code>.</li>
-        <li>Impact-driven tunneling exists with CCD off; enabling CCD arrests that class of escape.</li>
-        <li>Parallel stepping costs more than it saves at small scene sizes — 21 bodies ran 0.057 ms/step parallel vs 0.019 ms/step serial.</li>
+        <li>Mesh-vs-mesh stacking sinks. The GJK catch-all emits one support-midpoint contact per pair, so six stacked convex-mesh boxes end as a pile at <code>y≈-0.02</code>.</li>
+        <li>Impact-driven tunneling exists with CCD off. Enabling CCD arrests that class of escape.</li>
+        <li>Parallel stepping costs more than it saves at small scene sizes. With 21 bodies, parallel ran at 0.057 ms/step and serial at 0.019 ms/step.</li>
       </ul>
 
-      <h2>06 // next</h2>
-      <p>Mesh contact-manifold refinement, a GPU broadphase, and a broader joint set. The stress suite is the contract: any change that moves a pinned trajectory hash fails the build.</p>
+      <h2>06 // next steps</h2>
+      <p>I want to fix mesh contact manifolds, since mesh-vs-mesh stacking still sinks. After that, a GPU broadphase and more joint types. The stress suite stays the contract: if a pinned trajectory hash moves, the build fails.</p>
     </div>
 
     <nav class="case-nav container" aria-label="Project navigation">
@@ -133,7 +133,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>© <span id="year">2026</span> Omar Ansari</span>
-      <span>Built with HTML/CSS · no frameworks</span>
+      <span>Built with HTML and CSS. No frameworks.</span>
       <span>Mumbai, India</span>
     </div>
   </footer>
