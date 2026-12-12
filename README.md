@@ -44,12 +44,9 @@ Search for these before launch:
 - The three lorem-ipsum timeline paragraphs in `index.html`
 - `[intake]` wording if the contact section changes
 
-Then regenerate the PDF:
-
-```bash
-chrome --headless=new --no-pdf-header-footer \
-  --print-to-pdf=assets/resume.pdf resume.html
-```
+Then regenerate the PDF: serve the folder (`python -m http.server 8000`), open
+`http://localhost:8000/resume.html`, and click **Save as PDF**. The page is already
+styled for one A4 page.
 
 ## After publishing PhiEng packages
 
