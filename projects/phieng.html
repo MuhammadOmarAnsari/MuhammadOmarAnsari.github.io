@@ -86,7 +86,7 @@
         <li><strong>Collision</strong>: 2D SAT; 3D SAT for box-box, analytic paths for spheres, GJK/EPA for capsules and convex hulls, and contact generation.</li>
         <li><strong>Tiered broadphase</strong>: brute force, spatial hash, dynamic AABB tree, and a hybrid auto-select mode.</li>
         <li><strong>Dynamics</strong>: sequential-impulse solver, 2D joints, materials, and versioned snapshots that load v3 through v17.</li>
-        <li><strong>Extras</strong>: SPH fluids, Coulomb/Lorentz electromagnetics, quantum states and gates.</li>
+        <li><strong>Extras</strong>: SPH fluids, Coulomb/Lorentz electromagnetics, and a quantum layer with state vectors, density matrices, Lindblad evolution, VQE loops, and CHSH games.</li>
         <li><strong>C# version</strong> that follows the Rust algorithms iteration for iteration, plus a C ABI (<code>phieng_world_*</code>, <code>phieng_world3_*</code>).</li>
       </ul>
 
@@ -109,12 +109,14 @@
         <tbody>
           <tr><td>Brutal suite</td><td class="num">13 passed, 0 failed</td></tr>
           <tr><td>Determinism double-run</td><td class="num">hash 0xe0f4f2748072d545</td></tr>
+          <tr><td>2D pile step time</td><td class="num">2.45 → 0.57 ms/step (-77%)</td></tr>
           <tr><td>Mass-ratio soak</td><td class="num">20,000 steps at 10,000:1</td></tr>
+          <tr><td>Snapshot fuzzing</td><td class="num">20,000+ mutated snapshots</td></tr>
           <tr><td>Snapshot mid-chaos resume</td><td class="num">JSON == binary == direct</td></tr>
           <tr><td>Cross-platform parity</td><td class="num">Windows == Linux, byte-identical</td></tr>
         </tbody>
       </table>
-      <p>Thermal, nuclear, fuzzing, and tier-performance suites were also run on Windows x64 and Linux x64. Every physics reading matched byte for byte. Only the wall-clock timings differed.</p>
+      <p>The broadphase overhaul cut the 2D pile benchmark (1,500 bodies) from 2.45 to 0.57 ms/step, a 77% reduction. Thermal, nuclear, fuzzing, and tier-performance suites were also run on Windows x64 and Linux x64. Every physics reading matched byte for byte. Only the wall-clock timings differed.</p>
 
       <h2>05 // limitations</h2>
       <ul>
