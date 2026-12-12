@@ -75,6 +75,10 @@ img {
   height: auto;
 }
 
+figure {
+  margin: 0;
+}
+
 button {
   font: inherit;
 }
@@ -1126,6 +1130,7 @@ p {
 
 .case-table td {
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .case-table td:first-child {
