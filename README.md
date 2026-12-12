@@ -1,20 +1,39 @@
 # muhammadomaransari.github.io
 
-Personal portfolio for Omar Ansari — dark, terminal-modern, no frameworks.
+Personal portfolio for Omar Ansari. Dark, terminal-modern, no frameworks.
 
 Live target: **https://muhammadomaransari.github.io**
 
 ## Pages
 
 ```
-index.html                  home: hero, featured work, about, experiments, experience, contact
+index.html                  home: hero, featured work, research, about, experiments, experience, contact
 projects/phillm.html        PhiLLM-School case study
 projects/phieng.html        PhiEng case study
 projects/webfindzer.html    WebFindzer case study
 resume.html                 one-page resume (print to PDF)
 assets/resume.pdf           generated from resume.html
+assets/xi-metric-falsifiable-framework.pdf  12-page working note (v2.2)
+assets/img/xi-bifurcation.png               toy simulation plot
 404.html                    not-found page
 ```
+
+## Research note
+
+The home page has a `#research` section linking to the 12-page working note.
+The LaTeX source is `Desktop\3 BIG projects\xi-metric-falsifiable-framework.tex`.
+The repo folder for the note and toy simulation is
+`Desktop\3 BIG projects\xi-metric-sim`.
+
+The project copy describes the work as designed by Omar and implemented with AI
+coding tools. Keep that framing if you edit the copy.
+
+The research section currently links to the GitHub profile. Once
+`github.com/MuhammadOmarAnsari/xi-metric-sim` is public, change that link to the
+repository URL in `index.html`.
+
+If the note's page count changes, update the "12-page" wording in `index.html`
+and `resume.html`.
 
 ## Local preview
 
@@ -58,5 +77,5 @@ The site deliberately does **not** link crates.io or NuGet until the packages re
 ## Notes
 
 - All content is static HTML/CSS; `assets/js/main.js` only handles the mobile menu, reveal animations, active nav, and footer year.
-- Project figures are SVG diagrams generated from the project docs; the WebFindzer image is a live screenshot of webfindzer.com.
+- Project figures are SVG diagrams generated from the project docs; the WebFindzer image is a live screenshot of webfindzer.com. The research figure is the output of the toy simulation in `xi-metric-sim`.
 - Colors and type tokens live at the top of `assets/css/style.css`.

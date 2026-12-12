@@ -30,6 +30,7 @@
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="../index.html#projects">projects</a>
+        <a href="../index.html#research">research</a>
         <a href="../index.html#about">about</a>
         <a href="../index.html#experiments">earlier</a>
         <a href="../index.html#experience">experience</a>
@@ -49,7 +50,7 @@
         <p class="case-lede">PhiEng is a 2D and 3D physics engine with SPH fluids. The core is written in Rust, with a C# version that follows the same algorithms and a C ABI for P/Invoke. The main goal is for the same scene to produce the same result every time.</p>
 
         <dl class="case-meta">
-          <div><dt>Role</dt><dd>Engine, implementation, and tests</dd></div>
+          <div><dt>Role</dt><dd>Design, constraints, and tests</dd></div>
           <div><dt>Timeline</dt><dd>2026</dd></div>
           <div><dt>Stack</dt><dd>Rust, C#, and C ABI</dd></div>
           <div><dt>Status</dt><dd>v0.5.0-dev, source public</dd></div>
@@ -64,7 +65,7 @@
     </header>
 
     <figure class="case-hero container">
-      <img src="../assets/img/phieng-crates.svg" alt="Map of the PhiEng workspace: math, collision, broadphase, electromagnetics, quantum, dynamics, and engine crates, with a C# mirror and a C ABI.">
+      <img src="../assets/img/phieng-crates.svg" alt="Map of the PhiEng workspace: math, collision, broadphase, electromagnetics, quantum, dynamics, and engine crates, with a C# version and a C ABI.">
       <figcaption>Seven Rust crates, a C# version of the same algorithms, and a C ABI.</figcaption>
     </figure>
 
@@ -88,6 +89,8 @@
         <li><strong>Extras</strong>: SPH fluids, Coulomb/Lorentz electromagnetics, quantum states and gates.</li>
         <li><strong>C# version</strong> that follows the Rust algorithms iteration for iteration, plus a C ABI (<code>phieng_world_*</code>, <code>phieng_world3_*</code>).</li>
       </ul>
+
+      <p>I designed the workspace, the determinism constraints, and the test criteria. The implementation was written with AI assistance, and I verified the parity and stress tests.</p>
 
       <figure class="case-figure">
         <img src="../assets/img/phieng-bench.svg" alt="Terminal output showing 13 brutal stress tests passing and byte-identical physics readings between Windows x64 and Linux x64.">

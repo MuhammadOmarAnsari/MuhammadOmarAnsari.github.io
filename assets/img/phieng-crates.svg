@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
-  <title id="t">PhiEng workspace map: Rust crates, C# mirror, and C ABI</title>
+  <title id="t">PhiEng workspace map: Rust crates, C# version, and C ABI</title>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
@@ -17,7 +17,7 @@
 
   <!-- c# -->
   <rect x="530" y="120" width="220" height="52" rx="8" fill="#171C22" stroke="#232931"/>
-  <text x="640" y="143" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">C# mirror</text>
+  <text x="640" y="143" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">C# version</text>
   <text x="640" y="160" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#6C7480">PhiEng.* · .NET 10</text>
 
   <!-- c abi -->

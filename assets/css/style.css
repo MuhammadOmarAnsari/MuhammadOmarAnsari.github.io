@@ -213,6 +213,7 @@ p {
 .hero-grid > *,
 .about-grid > *,
 .project > *,
+.research-intro > *,
 .case-meta > *,
 .stat-row > *,
 .exp-grid > * {
@@ -758,6 +759,78 @@ p {
   color: var(--accent);
 }
 
+/* ---------- research ---------- */
+.research-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(36px, 6vw, 72px);
+  align-items: start;
+}
+
+.research-copy p {
+  color: var(--muted);
+  font-size: 16.5px;
+  line-height: 1.75;
+  max-width: 62ch;
+  margin-bottom: 18px;
+}
+
+.research-caveat {
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--accent);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.research-caveat h3 {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  margin: 0 0 10px;
+}
+
+.research-caveat ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.research-caveat li {
+  margin-bottom: 6px;
+}
+
+.research-caveat li::marker {
+  color: var(--accent);
+}
+
+.research-links {
+  margin-top: 24px;
+}
+
+.research-figure {
+  margin-top: clamp(36px, 5vw, 56px);
+}
+
+.research-figure img {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.research-figure figcaption {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: var(--dim);
+  margin-top: 10px;
+}
+
 /* ---------- experience ---------- */
 .timeline {
   border-top: 1px solid var(--border);
@@ -1226,7 +1299,8 @@ code {
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {
   .hero-grid,
-  .about-grid {
+  .about-grid,
+  .research-intro {
     grid-template-columns: 1fr;
   }
 

@@ -147,6 +147,13 @@
       font-style: italic;
     }
 
+    .project-note {
+      font-size: 9.5px;
+      color: var(--muted);
+      margin: 8px 0 0;
+      font-style: italic;
+    }
+
     ul {
       margin: 0;
       padding-left: 15px;
@@ -249,7 +256,7 @@
         </div>
         <p class="project-sub">Rust · C# version · C ABI · SAT / GJK / EPA · SPH fluids</p>
         <ul>
-          <li>Built a seven-crate Rust engine with tiered broadphase, joints, snapshots, and a C# version; exposed the core through a C ABI for P/Invoke.</li>
+          <li>Designed a seven-crate Rust engine with tiered broadphase, joints, snapshots, and a C# version; exposed the core through a C ABI for P/Invoke.</li>
           <li>Kept the simulation bit-exact with IEEE-exact trig and deterministic iteration. 13/13 brutal tests pass with byte-identical physics readings on Windows and Linux.</li>
         </ul>
       </div>
@@ -261,8 +268,25 @@
         </div>
         <p class="project-sub">Next.js 15 · TypeScript · PostgreSQL · Gemini · Paddle</p>
         <ul>
-          <li>Built a live product that collects public information from eight sources into a cited brief, with follow-up chat, workspaces, watchlists, and batch scans.</li>
-          <li>Added OAuth and TOTP MFA, Paddle billing with signed webhooks, API keys, outbound webhooks, and nine scheduled or event-driven background jobs.</li>
+          <li>Designed a live product that collects public information from eight sources into a cited brief, with follow-up chat, workspaces, watchlists, and batch scans.</li>
+          <li>Directed implementation of OAuth and TOTP MFA, Paddle billing with signed webhooks, API keys, outbound webhooks, and nine scheduled or event-driven background jobs.</li>
+        </ul>
+      </div>
+
+      <p class="project-note">AI coding tools were used for implementation; I designed the architectures and verified the results.</p>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">xi-metric-sim | network-stability model</span>
+          <span class="project-links">github.com/MuhammadOmarAnsari/xi-metric-sim</span>
+        </div>
+        <p class="project-sub">Bell number B7 · partition combinatorics · toy Xi simulation</p>
+        <ul>
+          <li>Wrote a 12-page working note on the 877 partitions of a 7-element set and a toy Xi stability score, with a pre-specified AUROC falsification test.</li>
+          <li>Built a small Python simulation that enumerates the 877 partitions and plots Xi on synthetic data. This is a toy model, not an empirical study.</li>
         </ul>
       </div>
     </section>
