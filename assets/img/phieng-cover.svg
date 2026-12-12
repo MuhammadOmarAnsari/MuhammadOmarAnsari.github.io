@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
+  <title id="t">PhiEng stress suite: 13 of 13 tests pass, bit-exact determinism, byte-identical Windows and Linux readings</title>
+  <rect width="800" height="500" fill="#0F1216"/>
+  <rect x="20" y="20" width="760" height="460" rx="10" fill="#0D1014" stroke="#232931"/>
+  <path d="M20 56 H780" stroke="#232931"/>
+  <circle cx="42" cy="38" r="4.5" fill="#FF5F56"/>
+  <circle cx="58" cy="38" r="4.5" fill="#FFBD2E"/>
+  <circle cx="74" cy="38" r="4.5" fill="#27C93F"/>
+  <text x="96" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">omar@mumbai — phieng / brutal</text>
+
+  <text x="44" y="94" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#3DDC97">$</text>
+  <text x="62" y="94" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14.5" fill="#E7E9EC">cargo test --release -p phieng --test brutal</text>
+  <text x="44" y="124" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6C7480">running 13 tests</text>
+
+  <text x="44" y="170" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#3DDC97">test result: ok. 13 passed; 0 failed</text>
+
+  <line x1="44" y1="196" x2="756" y2="196" stroke="#232931"/>
+
+  <text x="44" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="600" fill="#E7E9EC">13/13</text>
+  <text x="44" y="298" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#6C7480">BRUTAL TESTS</text>
+
+  <text x="420" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="600" fill="#3DDC97">bit-exact</text>
+  <text x="420" y="298" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#6C7480">PER-BACKEND DETERMINISM</text>
+
+  <line x1="44" y1="326" x2="756" y2="326" stroke="#232931"/>
+
+  <text x="44" y="366" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#98A0AA">Windows x64 <tspan fill="#3DDC97">==</tspan> Linux x64</text>
+  <text x="44" y="390" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6C7480">byte-identical physics readings</text>
+  <text x="44" y="430" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6C7480">hash 0xe0f4f2748072d545 · release build · brutal.rs</text>
+</svg>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebFindzer — Omar Ansari</title>
+  <meta name="description" content="Case study: a B2B intelligence SaaS that turns a company domain into a source-linked account brief, with an AI analyst, billing, and multi-tenant workspaces.">
+  <link rel="canonical" href="https://muhammadomaransari.github.io/projects/webfindzer.html">
+  <meta name="theme-color" content="#0b0d10">
+  <script>document.documentElement.classList.add("js");</script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="WebFindzer — case study">
+  <meta property="og:description" content="Eight public sources, a Gemini analyst, Paddle billing, and nine background jobs — live at webfindzer.com.">
+  <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html#top" aria-label="Omar Ansari, home">
+        <span class="prompt">oa@mumbai:</span>
+        <span class="path">~/projects/webfindzer$</span>
+        <span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="../index.html#projects">projects</a>
+        <a href="../index.html#about">about</a>
+        <a href="../index.html#experiments">experiments</a>
+        <a href="../index.html#experience">experience</a>
+        <a href="../index.html#contact">contact</a>
+        <a class="nav-resume" href="../assets/resume.pdf">resume ↓</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-head">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← all projects</a>
+        <p class="kicker">03 // product</p>
+        <h1>WebFindzer</h1>
+        <p class="case-lede">A B2B intelligence SaaS that turns any company domain into a source-linked account brief — with an AI analyst, billing, and multi-tenant workspaces.</p>
+
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Product · full-stack</dd></div>
+          <div><dt>Timeline</dt><dd>2026</dd></div>
+          <div><dt>Stack</dt><dd>Next.js · TypeScript · PostgreSQL</dd></div>
+          <div><dt>Status</dt><dd>Live · open beta</dd></div>
+        </dl>
+
+        <div class="verify">
+          <a href="https://www.webfindzer.com" target="_blank" rel="noopener">Live site ↗</a>
+          <a href="https://www.webfindzer.com/sample" target="_blank" rel="noopener">Sample brief ↗</a>
+          <a href="https://www.webfindzer.com/pricing" target="_blank" rel="noopener">Pricing ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <figure class="case-hero container">
+      <img src="../assets/img/webfindzer.jpg" alt="WebFindzer landing page: a source-linked account intelligence brief with evidence, citations, and a suggested talking point.">
+      <figcaption>Live product — a domain in, a cited account brief with a usable opener out.</figcaption>
+    </figure>
+
+    <div class="case-body container">
+      <div class="stat-row">
+        <div class="stat"><b>8</b><span>public sources aggregated</span></div>
+        <div class="stat"><b>9</b><span>scheduled / event jobs</span></div>
+        <div class="stat"><b>3</b><span>billing plans</span></div>
+      </div>
+
+      <h2>01 // the problem</h2>
+      <p>B2B account research is still done by hand: open the company site, search news, check GitHub, scan Hacker News, look up the corporate registry, check the archive, and stitch the findings into something a human can act on. The work is repetitive, the sources are public, and the output is usually a doc with no citations.</p>
+      <p>WebFindzer turns that into one flow: enter a domain, get a source-linked account brief, then ask follow-up questions in chat. It is a product, not a demo — auth, billing, workspaces, quotas, background jobs, and compliance pages are all part of the build.</p>
+
+      <h2>02 // the build</h2>
+      <ul>
+        <li><strong>Next.js 15 / React 19 / TypeScript</strong> single application, with Prisma over PostgreSQL and Tailwind for the interface.</li>
+        <li><strong>Eight public sources</strong>: ScrapingBee, SERP, GitHub, Hacker News, Google News, OpenCorporates, Brandfetch, and the Wayback Machine.</li>
+        <li><strong>Streamed scans</strong> with live progress, a 48-hour Redis cache, per-user quotas, and a provider-spend ceiling.</li>
+        <li><strong>Clemmy</strong>, a Gemini-powered analyst that answers follow-up questions per scan.</li>
+        <li><strong>Auth</strong>: email/password, verification, reset, Google and GitHub OAuth, TOTP MFA, backup codes, and session management.</li>
+        <li><strong>Billing</strong>: Paddle checkout, signed webhook sync, grace periods, and a customer portal.</li>
+        <li><strong>Workspaces</strong>: members, roles, invites, owner-based billing; watchlists with scheduled rescans and weekly digests.</li>
+        <li><strong>Batch scans, compare, export, share links, API keys, outbound webhooks, admin stats, audit log, and retention purge.</strong></li>
+      </ul>
+
+      <figure class="case-figure">
+        <img src="../assets/img/webfindzer-pipeline.svg" alt="Pipeline diagram: a company domain feeds eight public sources, a Gemini analyzer, a source-linked brief, and Clemmy follow-up chat.">
+        <figcaption>Each scan aggregates public business signals, then grounds the analyst in the same evidence.</figcaption>
+      </figure>
+
+      <h2>03 // the hard part</h2>
+      <p><strong>Graceful degradation.</strong> Optional integrations have to disappear cleanly: missing Redis turns caching into a no-op, missing sources return empty sections, and missing billing or email skips those paths without breaking the scan. The integration-diagnostics command verifies every provider with free checks and never prints a key.</p>
+      <p><strong>Billing correctness.</strong> The trial only starts when a signed Paddle webhook confirms checkout — <code>trialStartedAt</code> is never set by an abandoned cart. Webhook signatures are checked with a five-second timestamp tolerance, and subscription states are swept on a schedule rather than trusted from the client.</p>
+      <p><strong>Security surface.</strong> httpOnly JWT sessions, bcrypt passwords, hashed backup codes, CSRF origin checks, rate limits, CSP/HSTS/frame-denial headers, and signed outbound webhook deliveries with retries.</p>
+
+      <h2>04 // results</h2>
+      <table class="case-table">
+        <thead>
+          <tr><th>Surface</th><th class="num">State</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Product</td><td class="num">live at webfindzer.com</td></tr>
+          <tr><td>Plans</td><td class="num">$29 / $79 / $199 per month</td></tr>
+          <tr><td>Trial</td><td class="num">7 days, 20 briefs</td></tr>
+          <tr><td>Background jobs</td><td class="num">9 scheduled / event-driven</td></tr>
+          <tr><td>CI</td><td class="num">migrations → typecheck → lint → tests → build</td></tr>
+        </tbody>
+      </table>
+      <p>The repository is private, so the public artifact is the live product. The deployment runs on Vercel with PostgreSQL, Redis, Inngest, Paddle, Resend, PostHog, and Sentry; migrations are applied as a release step, not at runtime.</p>
+
+      <h2>05 // limitations</h2>
+      <ul>
+        <li>Source code is private; the live product is the verification surface.</li>
+        <li>Open beta — provider coverage and analyst grounding are still improving.</li>
+        <li>Scans only aggregate public business signals and deliberately avoid personal data.</li>
+      </ul>
+
+      <h2>06 // next</h2>
+      <p>More sources, better citation grounding for the analyst, and deeper compliance tooling. The interesting product problem is making the brief shorter without making it less trustworthy.</p>
+    </div>
+
+    <nav class="case-nav container" aria-label="Project navigation">
+      <a href="phieng.html">← PhiEng</a>
+      <a class="next" href="phillm.html">PhiLLM-School →</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Omar Ansari</span>
+      <span>Built with HTML/CSS · no frameworks</span>
+      <span>Mumbai, India</span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

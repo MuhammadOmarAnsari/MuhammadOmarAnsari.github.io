@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Ansari — Developer building AI models, physics engines, and shipped software</title>
+  <meta name="description" content="Omar Ansari is a developer in Mumbai building from-scratch systems: a 9.1B-parameter sparse MoE language model, a deterministic physics engine, and a live B2B SaaS.">
+  <link rel="canonical" href="https://muhammadomaransari.github.io/">
+  <meta name="theme-color" content="#0b0d10">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Omar Ansari — Developer">
+  <meta property="og:description" content="From-scratch AI models, deterministic physics engines, and shipped software.">
+  <meta property="og:url" content="https://muhammadomaransari.github.io/">
+  <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omar Ansari — Developer">
+  <meta name="twitter:description" content="From-scratch AI models, deterministic physics engines, and shipped software.">
+  <meta name="twitter:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Omar Ansari, home">
+        <span class="prompt">oa@mumbai:</span>
+        <span class="path">~$</span>
+        <span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#projects">projects</a>
+        <a href="#about">about</a>
+        <a href="#experiments">experiments</a>
+        <a href="#experience">experience</a>
+        <a href="#contact">contact</a>
+        <a class="nav-resume" href="assets/resume.pdf">resume ↓</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">// hello, world</p>
+            <h1>Omar<br>Ansari</h1>
+            <p class="hero-tag">Developer building from-scratch systems: <strong>AI models</strong>, <strong>physics engines</strong>, and <strong>shipped software</strong>.</p>
+            <p class="hero-status"><span class="status-dot" aria-hidden="true"></span> Class of 2026 · Mumbai, India</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View projects <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="assets/resume.pdf">Resume <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="socials">
+              <a href="https://github.com/MuhammadOmarAnsari" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://huggingface.co/HeckinWihOmar" target="_blank" rel="noopener">Hugging Face ↗</a>
+              <a href="mailto:studieswithomar@gmail.com">Email ↗</a>
+            </div>
+          </div>
+
+          <div class="terminal" aria-label="Terminal introduction">
+            <div class="terminal-bar">
+              <span class="dot red" aria-hidden="true"></span>
+              <span class="dot yellow" aria-hidden="true"></span>
+              <span class="dot green" aria-hidden="true"></span>
+              <span class="terminal-title">omar@mumbai — zsh</span>
+            </div>
+            <div class="terminal-body">
+              <div class="line"><span class="prompt">omar@mumbai:~$</span> <span class="cmd">whoami</span></div>
+              <div class="out">Omar Ansari — developer, Class of 2026</div>
+              <div class="line"><span class="prompt">omar@mumbai:~$</span> <span class="cmd">cat focus.txt</span></div>
+              <div class="out">AI systems · physics engines · shipping products</div>
+              <div class="line"><span class="prompt">omar@mumbai:~$</span> <span class="cmd">ls projects/</span></div>
+              <div class="out">phillm-school/&nbsp; phieng/&nbsp; webfindzer/</div>
+              <div class="line"><span class="prompt">omar@mumbai:~$</span> <span class="cmd">cat stack.txt</span></div>
+              <div class="out">python · rust · c# · typescript</div>
+              <div class="line"><span class="prompt">omar@mumbai:~$</span> <span class="cursor" aria-hidden="true"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- selected work -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">// selected work</p>
+            <h2>Three systems, built end to end.</h2>
+          </div>
+          <p>From a sparse MoE language model to a deterministic physics engine and a live SaaS — each project is documented, measured, and verifiable.</p>
+        </div>
+
+        <article class="project reveal">
+          <div class="project-visual">
+            <img src="assets/img/phillm-evals.svg" alt="Bar chart of PhiLLM-School exact-match results: 97.57% in-distribution, 99.37% tool-assisted, 93.09% paraphrased, 90.86% out-of-distribution.">
+          </div>
+          <div class="project-copy">
+            <p class="project-num">01 // machine learning</p>
+            <h3>PhiLLM-School</h3>
+            <p>A 9.1B-parameter sparse mixture-of-experts math model, trained from scratch and small enough to run on a 6 GB laptop GPU.</p>
+            <p class="spec">
+              <span>9.108B total</span><span>264.4M active/token</span><span>111 experts</span><span>97.6% exact match</span>
+            </p>
+            <div class="tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">MoE</span>
+              <span class="tag">Tokenizers</span>
+              <span class="tag">CUDA</span>
+            </div>
+            <div class="links">
+              <a class="link" href="https://huggingface.co/HeckinWihOmar/PhiLLM-School" target="_blank" rel="noopener">Model card ↗</a>
+              <a class="link" href="projects/phillm.html">Case study →</a>
+            </div>
+            <p class="note">Synthetic-template evals — not GSM8K/MATH.</p>
+          </div>
+        </article>
+
+        <article class="project reverse reveal">
+          <div class="project-visual">
+            <img src="assets/img/phieng-cover.svg" alt="Terminal output from PhiEng's brutal stress suite: 13 tests passed, with byte-identical readings on Windows and Linux.">
+          </div>
+          <div class="project-copy">
+            <p class="project-num">02 // systems</p>
+            <h3>PhiEng</h3>
+            <p>A deterministic 2D/3D rigid-body physics engine with SPH fluids — Rust core, mirrored C# implementation, and a C ABI.</p>
+            <p class="spec">
+              <span>bit-exact determinism</span><span>13/13 brutal tests</span><span>10,000:1 mass ratio</span><span>v0.5.0-dev</span>
+            </p>
+            <div class="tags">
+              <span class="tag">Rust</span>
+              <span class="tag">C#</span>
+              <span class="tag">SIMD</span>
+              <span class="tag">Physics</span>
+            </div>
+            <div class="links">
+              <a class="link" href="https://github.com/MuhammadOmarAnsari/phi_eng" target="_blank" rel="noopener">Source ↗</a>
+              <a class="link" href="projects/phieng.html">Case study →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-visual">
+            <img src="assets/img/webfindzer.jpg" alt="Screenshot of the WebFindzer landing page showing a source-linked account intelligence brief.">
+          </div>
+          <div class="project-copy">
+            <p class="project-num">03 // product</p>
+            <h3>WebFindzer</h3>
+            <p>A B2B intelligence SaaS that turns any company domain into a source-linked account brief — with an AI analyst, billing, and multi-tenant workspaces.</p>
+            <p class="spec">
+              <span>8 public sources</span><span>Gemini analyst</span><span>Paddle billing</span><span>live on Vercel</span>
+            </p>
+            <div class="tags">
+              <span class="tag">Next.js 15</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Gemini</span>
+            </div>
+            <div class="links">
+              <a class="link" href="https://www.webfindzer.com" target="_blank" rel="noopener">Live site ↗</a>
+              <a class="link" href="projects/webfindzer.html">Case study →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">// about</p>
+            <h2>Self-taught, systems-first.</h2>
+          </div>
+          <p>I learn by rebuilding the thing smaller, then measuring whether it actually behaves the way I claimed.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I'm Omar, a developer in Mumbai. I build systems from scratch to understand how they work — a sparse mixture-of-experts language model, a deterministic physics engine, and a B2B intelligence platform.</p>
+            <p>Most of what I know comes from reading source, breaking things, and rebuilding them. I care about <strong>measurable behavior</strong>: bit-exact simulation, eval numbers with honest caveats, and products that survive real billing and real users.</p>
+            <p>I graduated high school in 2026 and I'm looking for a CS program where I can keep working close to the metal and close to the product.</p>
+          </div>
+
+          <aside class="skills reveal" aria-label="Technical skills">
+            <div class="skill-group">
+              <h4>Languages</h4>
+              <div class="chips">
+                <span class="chip">Python</span><span class="chip">Rust</span><span class="chip">C#</span><span class="chip">TypeScript</span><span class="chip">C</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>ML / data</h4>
+              <div class="chips">
+                <span class="chip">PyTorch</span><span class="chip">tokenizers</span><span class="chip">synthetic data</span><span class="chip">CUDA</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Systems</h4>
+              <div class="chips">
+                <span class="chip">PostgreSQL</span><span class="chip">Prisma</span><span class="chip">Redis</span><span class="chip">Inngest</span><span class="chip">Linux</span><span class="chip">Git</span><span class="chip">CI/CD</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Interfaces</h4>
+              <div class="chips">
+                <span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Tailwind</span><span class="chip">REST</span><span class="chip">webhooks</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- early experiments -->
+    <section class="section" id="experiments">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">// early experiments</p>
+            <h2>Where the Rust started.</h2>
+          </div>
+          <p>First projects, kept as a record of the learning curve — before the engine and the model.</p>
+        </div>
+
+        <div class="exp-grid">
+          <a class="exp-card reveal" href="https://github.com/MuhammadOmarAnsari/Snake-Game-Rust" target="_blank" rel="noopener">
+            <h3>Snake-Game-Rust</h3>
+            <p>A terminal snake game built while learning ownership, state, and game loops.</p>
+            <div class="exp-meta"><span>Rust</span><span>repo ↗</span></div>
+          </a>
+          <a class="exp-card reveal" href="https://github.com/MuhammadOmarAnsari/Port-Sniffer" target="_blank" rel="noopener">
+            <h3>Port-Sniffer</h3>
+            <p>A basic TCP port scanner with a command-line interface.</p>
+            <div class="exp-meta"><span>Rust</span><span>repo ↗</span></div>
+          </a>
+          <a class="exp-card reveal" href="https://github.com/MuhammadOmarAnsari/buy-sell-script" target="_blank" rel="noopener">
+            <h3>buy-sell-script</h3>
+            <p>A CLI parser that turns trade inputs into hold, sell, or buy decisions.</p>
+            <div class="exp-meta"><span>Rust</span><span>repo ↗</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">// experience</p>
+            <h2>Receipts beyond code.</h2>
+          </div>
+          <p>Placeholder entries — to be replaced with real hackathons, awards, leadership, and certifications.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-date">2026</div>
+            <div>
+              <h3>[Hackathon / competition] <span class="placeholder-tag">placeholder</span></h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div>
+              <h3>[Club / leadership role] <span class="placeholder-tag">placeholder</span></h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2024</div>
+            <div>
+              <h3>[Award / certification] <span class="placeholder-tag">placeholder</span></h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="kicker">// contact</p>
+        <h2>Let's build something worth verifying.</h2>
+        <p>I'm applying to CS programs and open to interesting problems. The fastest way to reach me is email.</p>
+        <a class="email-btn" href="mailto:studieswithomar@gmail.com">studieswithomar@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="socials center">
+          <a href="https://github.com/MuhammadOmarAnsari" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://huggingface.co/HeckinWihOmar" target="_blank" rel="noopener">Hugging Face ↗</a>
+          <a href="https://www.webfindzer.com" target="_blank" rel="noopener">WebFindzer ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Omar Ansari</span>
+      <span>Built with HTML/CSS · no frameworks</span>
+      <span>Mumbai, India</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

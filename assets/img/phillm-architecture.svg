@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
+  <title id="t">PhiLLM routing architecture: frozen trunk, router, shared expert, and 111 routed experts</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
+    </marker>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#232A33"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#0F1216"/>
+  <text x="40" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#6C7480">PHILLM-SCHOOL / ROUTING</text>
+  <text x="40" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="27" font-weight="600" fill="#E7E9EC">One trunk, 111 experts, two active</text>
+
+  <!-- tokens -->
+  <rect x="40" y="220" width="100" height="64" rx="8" fill="#171C22" stroke="#232931"/>
+  <text x="90" y="248" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">tokens</text>
+  <text x="90" y="266" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6C7480">512 ctx</text>
+
+  <!-- trunk -->
+  <rect x="180" y="200" width="140" height="104" rx="8" fill="#171C22" stroke="#232931"/>
+  <text x="250" y="242" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">frozen</text>
+  <text x="250" y="260" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">shared trunk</text>
+  <text x="250" y="280" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">no gradient updates</text>
+
+  <!-- router -->
+  <rect x="360" y="220" width="110" height="64" rx="8" fill="#171C22" stroke="#232931"/>
+  <text x="415" y="247" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">router</text>
+  <text x="415" y="265" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">top-2 gating</text>
+
+  <!-- shared expert -->
+  <rect x="520" y="120" width="240" height="56" rx="8" fill="#171C22" stroke="#3DDC97" stroke-opacity="0.55"/>
+  <text x="640" y="144" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#E7E9EC">shared expert</text>
+  <text x="640" y="162" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#3DDC97">always on</text>
+
+  <!-- experts panel -->
+  <rect x="520" y="220" width="240" height="200" rx="8" fill="#14181D" stroke="#232931"/>
+  <text x="532" y="242" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#E7E9EC">111 routed experts</text>
+  <text x="748" y="242" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#6C7480">top-2</text>
+  <rect x="532" y="256" width="192" height="128" fill="url(#grid)"/>
+  <rect x="548" y="272" width="12" height="12" fill="#3DDC97"/>
+  <rect x="612" y="320" width="12" height="12" fill="#3DDC97"/>
+  <rect x="532" y="396" width="10" height="10" fill="#3DDC97"/>
+  <text x="550" y="405" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#98A0AA">active this token</text>
+
+  <!-- arrows -->
+  <g fill="none" stroke="#3DDC97" stroke-opacity="0.55" stroke-width="1.5">
+    <line x1="140" y1="252" x2="174" y2="252" marker-end="url(#arrow)"/>
+    <line x1="320" y1="252" x2="354" y2="252" marker-end="url(#arrow)"/>
+    <path d="M470 252 H500 V148 H514" marker-end="url(#arrow)"/>
+    <path d="M470 252 H500 V300 H514" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="40" y="470" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6C7480">9.108B total parameters · 264.4M active per token · memory-mapped experts</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
+  <title id="t">PhiEng brutal stress-test output: 13 tests passed, byte-identical across Windows and Linux</title>
+  <rect width="800" height="500" fill="#0F1216"/>
+  <rect x="20" y="20" width="760" height="460" rx="10" fill="#0D1014" stroke="#232931"/>
+  <path d="M20 56 H780" stroke="#232931"/>
+  <circle cx="42" cy="38" r="4.5" fill="#FF5F56"/>
+  <circle cx="58" cy="38" r="4.5" fill="#FFBD2E"/>
+  <circle cx="74" cy="38" r="4.5" fill="#27C93F"/>
+  <text x="96" y="42" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">omar@mumbai — phieng</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">
+    <text x="44" y="88" fill="#3DDC97">$</text>
+    <text x="60" y="88" fill="#E7E9EC">cargo test --release -p phieng --test brutal</text>
+    <text x="44" y="114" fill="#6C7480">running 13 tests</text>
+
+    <text x="44" y="142" fill="#98A0AA">test deep_overlap_eject_2d</text>
+    <text x="330" y="142" fill="#6C7480">..................</text>
+    <text x="520" y="142" fill="#3DDC97">ok</text>
+
+    <text x="44" y="168" fill="#98A0AA">test determinism_double_run_2d</text>
+    <text x="330" y="168" fill="#6C7480">.............</text>
+    <text x="520" y="168" fill="#3DDC97">ok</text>
+    <text x="548" y="168" fill="#6C7480">hash 0xe0f4f274…</text>
+
+    <text x="44" y="194" fill="#98A0AA">test joint_gauntlet_2d</text>
+    <text x="330" y="194" fill="#6C7480">....................</text>
+    <text x="520" y="194" fill="#3DDC97">ok</text>
+    <text x="548" y="194" fill="#6C7480">err 0.0063</text>
+
+    <text x="44" y="220" fill="#98A0AA">test mass_ratio_soak_2d</text>
+    <text x="330" y="220" fill="#6C7480">..................</text>
+    <text x="520" y="220" fill="#3DDC97">ok</text>
+    <text x="548" y="220" fill="#6C7480">20,000 steps</text>
+
+    <text x="44" y="246" fill="#98A0AA">test parallel_parity_scale_2d</text>
+    <text x="330" y="246" fill="#6C7480">............</text>
+    <text x="520" y="246" fill="#3DDC97">ok</text>
+    <text x="548" y="246" fill="#6C7480">serial == parallel</text>
+
+    <text x="44" y="272" fill="#98A0AA">test snapshot_midchaos_3d</text>
+    <text x="330" y="272" fill="#6C7480">...............</text>
+    <text x="520" y="272" fill="#3DDC97">ok</text>
+    <text x="548" y="272" fill="#6C7480">json == bin</text>
+
+    <text x="44" y="298" fill="#6C7480">...</text>
+
+    <text x="44" y="330" fill="#3DDC97">test result: ok. 13 passed; 0 failed; 0 ignored</text>
+  </g>
+
+  <line x1="44" y1="354" x2="756" y2="354" stroke="#232931"/>
+  <text x="44" y="382" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#98A0AA">Windows x64</text>
+  <text x="128" y="382" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#3DDC97">==</text>
+  <text x="152" y="382" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#98A0AA">Linux x64</text>
+  <text x="216" y="382" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#6C7480">— byte-identical physics readings</text>
+
+  <text x="44" y="438" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#6C7480">release build · Ryzen 7 7745HS · brutal.rs</text>
+</svg>

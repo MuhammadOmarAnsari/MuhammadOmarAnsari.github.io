@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
+  <title id="t">PhiLLM-School exact-match evaluation results</title>
+  <rect width="800" height="500" fill="#0F1216"/>
+  <text x="40" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#6C7480">PHILLM-SCHOOL / EVALUATION</text>
+  <text x="40" y="88" font-family="Inter, Segoe UI, sans-serif" font-size="30" font-weight="600" fill="#E7E9EC">Exact match by probe</text>
+  <text x="40" y="112" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#98A0AA">synthetic-template evals — not GSM8K / MATH</text>
+
+  <!-- grid -->
+  <g stroke="#232931" stroke-width="1">
+    <line x1="270" y1="150" x2="270" y2="410"/>
+    <line x1="380" y1="150" x2="380" y2="410"/>
+    <line x1="490" y1="150" x2="490" y2="410"/>
+    <line x1="600" y1="150" x2="600" y2="410"/>
+    <line x1="710" y1="150" x2="710" y2="410"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#6C7480" text-anchor="middle">
+    <text x="270" y="432">0</text>
+    <text x="380" y="432">25</text>
+    <text x="490" y="432">50</text>
+    <text x="600" y="432">75</text>
+    <text x="710" y="432">100%</text>
+  </g>
+
+  <!-- row 1 -->
+  <text x="40" y="195" font-family="Inter, Segoe UI, sans-serif" font-size="17" fill="#C3C8CE">In-distribution</text>
+  <rect x="270" y="171" width="429" height="32" rx="3" fill="#3DDC97"/>
+  <text x="709" y="193" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#E7E9EC">97.57%</text>
+
+  <!-- row 2 -->
+  <text x="40" y="265" font-family="Inter, Segoe UI, sans-serif" font-size="17" fill="#C3C8CE">Tool-assisted</text>
+  <rect x="270" y="241" width="437" height="32" rx="3" fill="#3DDC97" opacity="0.82"/>
+  <text x="717" y="263" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#E7E9EC">99.37%</text>
+
+  <!-- row 3 -->
+  <text x="40" y="335" font-family="Inter, Segoe UI, sans-serif" font-size="17" fill="#C3C8CE">Paraphrased</text>
+  <rect x="270" y="311" width="410" height="32" rx="3" fill="#3DDC97" opacity="0.62"/>
+  <text x="690" y="333" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#E7E9EC">93.09%</text>
+
+  <!-- row 4 -->
+  <text x="40" y="405" font-family="Inter, Segoe UI, sans-serif" font-size="17" fill="#C3C8CE">OOD difficulty-shifted</text>
+  <rect x="270" y="381" width="400" height="32" rx="3" fill="#3DDC97" opacity="0.42"/>
+  <text x="680" y="403" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#E7E9EC">90.86%</text>
+
+  <text x="40" y="474" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#6C7480">9.108B total · 264.4M active per token · 111 routed experts</text>
+</svg>
