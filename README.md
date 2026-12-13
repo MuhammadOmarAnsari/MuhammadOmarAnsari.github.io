@@ -71,6 +71,7 @@ styled for one A4 page.
 PhiEng 0.5.0 is published:
 
 - **crates.io:** https://crates.io/crates/phieng (seven crates)
+- **Docs.rs:** https://docs.rs/phieng
 - **NuGet:** https://www.nuget.org/packages/PhiEng (eight packages)
 - **GitHub release:** https://github.com/MuhammadOmarAnsari/phi_eng/releases/tag/v0.5.0
 
