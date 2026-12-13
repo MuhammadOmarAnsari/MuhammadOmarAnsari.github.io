@@ -13,14 +13,14 @@ projects/phieng.html        PhiEng case study
 projects/webfindzer.html    WebFindzer case study
 resume.html                 one-page resume (print to PDF)
 assets/resume.pdf           generated from resume.html
-assets/xi-metric-falsifiable-framework.pdf  12-page working note (v2.2)
+assets/xi-metric-falsifiable-framework.pdf  15-page working note (v2.3)
 assets/img/xi-bifurcation.png               toy simulation plot
 404.html                    not-found page
 ```
 
 ## Research note
 
-The home page has a `#research` section linking to the 12-page working note.
+The home page has a `#research` section linking to the 15-page working note.
 The LaTeX source is `Desktop\3 BIG projects\xi-metric-falsifiable-framework.tex`.
 The repo folder for the note and toy simulation is
 `Desktop\3 BIG projects\xi-metric-sim`.
@@ -32,7 +32,7 @@ The research section currently links to the GitHub profile. Once
 `github.com/MuhammadOmarAnsari/xi-metric-sim` is public, change that link to the
 repository URL in `index.html`.
 
-If the note's page count changes, update the "12-page" wording in `index.html`
+If the note's page count changes, update the "15-page" wording in `index.html`
 and `resume.html`.
 
 ## Local preview
