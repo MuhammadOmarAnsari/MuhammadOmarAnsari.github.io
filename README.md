@@ -66,13 +66,15 @@ Then regenerate the PDF: serve the folder (`python -m http.server 8000`), open
 `http://localhost:8000/resume.html`, and click **Save as PDF**. The page is already
 styled for one A4 page.
 
-## After publishing PhiEng packages
+## Published packages
 
-The site deliberately does **not** link crates.io or NuGet until the packages resolve. Once published:
+PhiEng 0.5.0 is published:
 
-1. In `index.html`, add `crates.io` / `NuGet` links to the PhiEng card and change the one-liner to mention the releases.
-2. In `projects/phieng.html`, update the `Status` field and add the registry links to the `.verify` row.
-3. Add a `v0.5.0` GitHub release with native binaries.
+- **crates.io:** https://crates.io/crates/phieng (seven crates)
+- **NuGet:** https://www.nuget.org/packages/PhiEng (eight packages)
+- **GitHub release:** https://github.com/MuhammadOmarAnsari/phi_eng/releases/tag/v0.5.0
+
+The site links both registries from the PhiEng card and case study.
 
 ## Notes
 
