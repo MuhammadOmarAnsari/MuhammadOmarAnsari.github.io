@@ -71,5 +71,5 @@
     <path d="M460 146 H500 V226 H524" marker-end="url(#arrow)"/>
   </g>
 
-  <text x="40" y="474" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">v0.5.0-dev · Rust 1.78 · .NET 10 · bit-exact determinism · 13/13 brutal tests</text>
+  <text x="40" y="474" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">v0.5.0 · Rust 1.78 · .NET 10 · bit-exact determinism · 13/13 brutal tests</text>
 </svg>
