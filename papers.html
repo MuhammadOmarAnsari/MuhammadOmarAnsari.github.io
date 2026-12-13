@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical Reports | Omar Ansari</title>
+  <meta name="description" content="Working technical reports on PhiLLM-School, PhiEng, and xi-metric-877, with PDF downloads and source links.">
+  <link rel="canonical" href="https://muhammadomaransari.github.io/papers.html">
+  <meta name="theme-color" content="#0b0d10">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Technical Reports | Omar Ansari">
+  <meta property="og:description" content="Working technical reports on a sparse math model, a deterministic physics engine, and a combinatorial stability model.">
+  <meta property="og:url" content="https://muhammadomaransari.github.io/papers.html">
+  <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Technical Reports | Omar Ansari">
+  <meta name="twitter:description" content="Working technical reports on PhiLLM-School, PhiEng, and xi-metric-877.">
+  <meta name="twitter:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html#top" aria-label="Omar Ansari, home">
+        <span class="prompt">oa@mumbai:</span>
+        <span class="path">~/papers$</span>
+        <span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html#projects">projects</a>
+        <a class="active" href="papers.html" aria-current="page">papers</a>
+        <a href="index.html#about">about</a>
+        <a href="index.html#experiments">earlier</a>
+        <a href="index.html#experience">experience</a>
+        <a href="index.html#contact">contact</a>
+        <a class="nav-resume" href="assets/resume.pdf">resume ↓</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-head">
+      <div class="container">
+        <a class="back-link" href="index.html">← home</a>
+        <p class="kicker">// papers</p>
+        <h1>Technical Reports</h1>
+        <p class="case-lede">Three working reports on the systems, models, and experiments behind the projects. They are technical reports, not peer-reviewed publications.</p>
+        <div class="verify">
+          <a href="#phillm">PhiLLM-School</a>
+          <a href="#phieng">PhiEng</a>
+          <a href="#xi-metric">xi-metric-877</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section papers-section" id="papers">
+      <div class="container">
+        <aside class="research-caveat paper-note">
+          <h3>Scope and authorship</h3>
+          <p>Working technical reports, not peer-reviewed publications. AI coding tools were used for implementation; the author designed the systems, data pipelines, and evaluation criteria, and verified the results. Text is licensed CC BY 4.0. The reports state their own training, data, and protocol limits.</p>
+        </aside>
+
+        <div class="paper-list">
+          <article class="paper" id="phillm">
+            <div class="paper-index">01</div>
+            <div class="paper-body">
+              <p class="kicker">Report 1 · machine learning</p>
+              <h3>PhiLLM-School: A Sparse Mixture-of-Experts Math Language Model for a 6 GB GPU</h3>
+              <p class="paper-abstract">PhiLLM-School is a 9.108B-parameter sparse mixture-of-experts model with a 264.4M active path per token. It is trained on 249.1M tokens of verifier-checked synthetic math data and evaluated on a synthetic-template test set: 97.57% exact match model-only in distribution, 99.37% tool-assisted, 93.09% on paraphrases, and 90.86% on a difficulty-shifted probe. The report covers the architecture, data pipeline, lazy expert loading, and the 33.3% out-of-distribution routing result. It is not a claim of general math reasoning.</p>
+              <p class="paper-meta"><span>17 pages</span><span>Report 1 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
+              <div class="links paper-actions">
+                <a class="btn btn-primary" href="assets/papers/phillm-technical-report.pdf">Download PDF ↓</a>
+                <a class="link" href="https://github.com/MuhammadOmarAnsari/phillm-paper" target="_blank" rel="noopener">Source ↗</a>
+                <a class="link" href="https://huggingface.co/HeckinWihOmar/PhiLLM-School" target="_blank" rel="noopener">Model card ↗</a>
+              </div>
+              <details class="bibtex">
+                <summary>BibTeX</summary>
+                <pre><code>@techreport{ansari2026phillm,
+  author      = {Omar Ansari},
+  title       = {PhiLLM-School: A Sparse Mixture-of-Experts Math Language Model for a 6 GB GPU},
+  institution = {Independent},
+  type        = {Technical Report},
+  number      = {1},
+  year        = {2026},
+  month       = {December},
+  url         = {https://muhammadomaransari.github.io/assets/papers/phillm-technical-report.pdf}
+}</code></pre>
+              </details>
+            </div>
+          </article>
+
+          <article class="paper" id="phieng">
+            <div class="paper-index">02</div>
+            <div class="paper-body">
+              <p class="kicker">Report 2 · systems</p>
+              <h3>PhiEng: Deterministic Cross-Language Physics with SPH, Electromagnetics, and Quantum Extensions</h3>
+              <p class="paper-abstract">PhiEng is a deterministic 2D and 3D physics engine with a seven-crate Rust workspace, a C# mirror, and a C ABI. It covers SAT and GJK/EPA collision, four broadphase modes, sequential impulses, SPH fluids, electromagnetics, thermal and nuclear layers, and a quantum simulator. The report documents the determinism contract, 13/13 brutal tests, 20,000+ snapshot fuzz cases, and the 2.45 to 0.57 ms/step 2D pile result. It also records the mesh-stacking and CCD-off tunneling limits.</p>
+              <p class="paper-meta"><span>22 pages</span><span>Report 2 · v0.5.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
+              <div class="links paper-actions">
+                <a class="btn btn-primary" href="assets/papers/phieng-technical-report.pdf">Download PDF ↓</a>
+                <a class="link" href="https://github.com/MuhammadOmarAnsari/phi_eng/tree/main/paper" target="_blank" rel="noopener">Source ↗</a>
+                <a class="link" href="https://crates.io/crates/phieng" target="_blank" rel="noopener">crates.io ↗</a>
+                <a class="link" href="https://www.nuget.org/packages/PhiEng" target="_blank" rel="noopener">NuGet ↗</a>
+              </div>
+              <details class="bibtex">
+                <summary>BibTeX</summary>
+                <pre><code>@techreport{ansari2026phieng,
+  author      = {Omar Ansari},
+  title       = {PhiEng: Deterministic Cross-Language Physics with SPH, Electromagnetics, and Quantum Extensions},
+  institution = {Independent},
+  type        = {Technical Report},
+  number      = {2},
+  year        = {2026},
+  month       = {December},
+  url         = {https://muhammadomaransari.github.io/assets/papers/phieng-technical-report.pdf}
+}</code></pre>
+              </details>
+            </div>
+          </article>
+
+          <article class="paper" id="xi-metric">
+            <div class="paper-index">03</div>
+            <div class="paper-body">
+              <p class="kicker">Report 3 · combinatorial model</p>
+              <h3>xi-metric-877: A Combinatorial Network-Stability Model with a Falsifiable AUROC Protocol</h3>
+              <p class="paper-abstract">xi-metric-877 maps the 877 partitions of a 7-element set (the Bell number B<sub>7</sub>) to a network of law-nodes and defines a stability score &Xi; from entropy and correlation. The report proves the combinatorial facts, derives a Lyapunov energy for a gradient-flow model, and presents a synthetic 877-node simulation. It also states a proposed AUROC falsification protocol with a 0.85 threshold and a public retraction commitment. The protocol has not been run; the consciousness interpretation is speculative.</p>
+              <p class="paper-meta"><span>18 pages</span><span>Report 3 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
+              <div class="links paper-actions">
+                <a class="btn btn-primary" href="assets/papers/xi-metric-877-technical-report.pdf">Download PDF ↓</a>
+                <a class="link" href="https://github.com/MuhammadOmarAnsari/xi-metric-sim/tree/main/paper" target="_blank" rel="noopener">Source ↗</a>
+                <a class="link" href="assets/xi-metric-falsifiable-framework.pdf">Working note v2.3 (PDF) ↗</a>
+              </div>
+              <details class="bibtex">
+                <summary>BibTeX</summary>
+                <pre><code>@techreport{ansari2026ximetric,
+  author      = {Omar Ansari},
+  title       = {xi-metric-877: A Combinatorial Network-Stability Model with a Falsifiable AUROC Protocol},
+  institution = {Independent},
+  type        = {Technical Report},
+  number      = {3},
+  year        = {2026},
+  month       = {December},
+  url         = {https://muhammadomaransari.github.io/assets/papers/xi-metric-877-technical-report.pdf}
+}</code></pre>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Omar Ansari</span>
+      <span>Built with HTML and CSS. No frameworks.</span>
+      <span>Mumbai, India</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -8,32 +8,51 @@ Live target: **https://muhammadomaransari.github.io**
 
 ```
 index.html                  home: hero, featured work, research, about, experiments, experience, contact
+papers.html                 technical reports and PDF downloads
 projects/phillm.html        PhiLLM-School case study
 projects/phieng.html        PhiEng case study
 projects/webfindzer.html    WebFindzer case study
 resume.html                 one-page resume (print to PDF)
 assets/resume.pdf           generated from resume.html
-assets/xi-metric-falsifiable-framework.pdf  15-page working note (v2.3)
-assets/img/xi-bifurcation.png               toy simulation plot
+assets/papers/phillm-technical-report.pdf         17-page technical report
+assets/papers/phieng-technical-report.pdf         22-page technical report
+assets/papers/xi-metric-877-technical-report.pdf  18-page technical report
+assets/xi-metric-falsifiable-framework.pdf        15-page working note (v2.3)
+assets/img/xi-bifurcation.png                     toy simulation plot
 404.html                    not-found page
 ```
 
+## Technical reports
+
+`papers.html` lists three working technical reports. They are not peer-reviewed
+publications.
+
+| Report | Pages | PDF | Source |
+|---|---:|---|---|
+| PhiLLM-School | 17 | `assets/papers/phillm-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/phillm-paper |
+| PhiEng | 22 | `assets/papers/phieng-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/phi_eng/tree/main/paper |
+| xi-metric-877 | 18 | `assets/papers/xi-metric-877-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/xi-metric-sim/tree/main/paper |
+
+The PhiLLM and PhiEng case studies link their reports from the top action row.
+The home Research section links the xi-metric report and the v2.3 note.
+
 ## Research note
 
-The home page has a `#research` section linking to the 15-page working note.
-The LaTeX source is `Desktop\3 BIG projects\xi-metric-falsifiable-framework.tex`.
-The repo folder for the note and toy simulation is
-`Desktop\3 BIG projects\xi-metric-sim`.
+The home page has a `#research` section with the 15-page working note and the
+18-page formal report. The v2.3 note is
+`assets/xi-metric-falsifiable-framework.pdf`; the formal report is
+`assets/papers/xi-metric-877-technical-report.pdf`.
+
+The LaTeX sources are in `Desktop\3 BIG projects\xi-metric-sim\paper\`:
+`xi-metric-falsifiable-framework.tex` (v2.3) and
+`xi-metric-877-technical-report.tex` (formal edition). The public repo is
+https://github.com/MuhammadOmarAnsari/xi-metric-sim.
 
 The project copy describes the work as designed by Omar and implemented with AI
 coding tools. Keep that framing if you edit the copy.
 
-The research section currently links to the GitHub profile. Once
-`github.com/MuhammadOmarAnsari/xi-metric-sim` is public, change that link to the
-repository URL in `index.html`.
-
-If the note's page count changes, update the "15-page" wording in `index.html`
-and `resume.html`.
+If the page counts change, update the "15-page" and "18-page" wording in
+`index.html`, `papers.html`, and `resume.html`.
 
 ## Local preview
 

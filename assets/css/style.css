@@ -831,6 +831,165 @@ p {
   margin-top: 10px;
 }
 
+/* ---------- papers ---------- */
+.papers-section {
+  padding-top: clamp(40px, 6vw, 72px);
+}
+
+.paper-note {
+  max-width: 78ch;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+
+.paper-note p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.paper-list {
+  border-top: 1px solid var(--border);
+}
+
+.paper {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 28px;
+  padding: clamp(30px, 4vw, 44px) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.paper-index {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  padding-top: 6px;
+}
+
+.paper-body {
+  min-width: 0;
+}
+
+.paper-body .kicker {
+  margin-bottom: 6px;
+}
+
+.paper-body h3 {
+  margin: 0 0 14px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  max-width: 32ch;
+  overflow-wrap: break-word;
+}
+
+.paper-abstract {
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.75;
+  max-width: 78ch;
+  margin: 0 0 18px;
+  overflow-wrap: break-word;
+}
+
+.paper-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0 0 20px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.paper-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.paper-meta span + span::before {
+  content: "/";
+  color: var(--border-strong);
+}
+
+.paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.paper-actions .btn {
+  font-size: 12px;
+  padding: 10px 16px;
+}
+
+.paper-actions .link {
+  font-size: 12px;
+}
+
+.bibtex {
+  margin-top: 22px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+
+.bibtex summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+  list-style: none;
+}
+
+.bibtex summary::-webkit-details-marker {
+  display: none;
+}
+
+.bibtex summary::before {
+  content: "+ ";
+  color: var(--accent);
+}
+
+.bibtex[open] summary::before {
+  content: "− ";
+}
+
+.bibtex pre {
+  margin: 0;
+  padding: 0 14px 14px;
+  overflow-x: auto;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.65;
+  color: var(--text-2);
+}
+
+@media (max-width: 700px) {
+  .paper {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .paper-index {
+    padding-top: 0;
+  }
+
+  .paper-body h3 {
+    max-width: none;
+  }
+}
+
 /* ---------- experience ---------- */
 .timeline {
   border-top: 1px solid var(--border);
