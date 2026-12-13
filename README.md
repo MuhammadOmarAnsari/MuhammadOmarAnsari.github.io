@@ -34,7 +34,9 @@ publications.
 | xi-metric-877 | 18 | `assets/papers/xi-metric-877-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/xi-metric-sim/tree/main/paper |
 
 The PhiLLM and PhiEng case studies link their reports from the top action row.
-The home Research section links the xi-metric report and the v2.3 note.
+The home Research section links the xi-metric report and the v2.3 note. After
+rebuilding a report, copy the new PDF into `assets/papers/` and update the page
+count in `papers.html`, `index.html`, `resume.html`, and this README.
 
 ## Research note
 
