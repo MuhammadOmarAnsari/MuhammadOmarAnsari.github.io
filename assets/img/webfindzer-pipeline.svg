@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t">
-  <title id="t">WebFindzer pipeline: company domain, eight public sources, Gemini analysis, source-linked brief and Clemmy chat</title>
+  <title id="t">WebFindzer pipeline: company domain, public sources, Gemini analysis, source-linked brief and Clemmy chat</title>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
@@ -8,47 +8,47 @@
 
   <rect width="800" height="500" fill="#0F1216"/>
   <text x="40" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#6C7480">WEBFINDZER / PIPELINE</text>
-  <text x="40" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="27" font-weight="600" fill="#E7E9EC">WebFindzer pipeline</text>
+  <text x="40" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="27" font-weight="600" fill="#E7E9EC">Account intelligence pipeline</text>
 
   <!-- input -->
   <rect x="30" y="210" width="130" height="70" rx="8" fill="#171C22" stroke="#232931"/>
   <text x="95" y="238" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#E7E9EC">company domain</text>
-  <text x="95" y="257" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#3DDC97">acme.com</text>
+  <text x="95" y="257" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#3DDC97">northstar-logistics.example</text>
 
   <!-- sources panel -->
   <rect x="195" y="100" width="250" height="300" rx="10" fill="#14181D" stroke="#232931"/>
-  <text x="210" y="126" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">8 PUBLIC SOURCES</text>
+  <text x="210" y="126" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">PUBLIC SOURCES</text>
 
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#C3C8CE">
     <rect x="210" y="140" width="108" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="222" y="166">ScrapingBee</text>
+    <text x="222" y="166">Websites</text>
 
     <rect x="328" y="140" width="102" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="340" y="166">SERP API</text>
+    <text x="340" y="166">Careers</text>
 
     <rect x="210" y="192" width="108" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="222" y="218">GitHub</text>
+    <text x="222" y="218">Search</text>
 
     <rect x="328" y="192" width="102" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="340" y="218">Hacker News</text>
+    <text x="340" y="218">GitHub</text>
 
     <rect x="210" y="244" width="108" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="222" y="270">Google News</text>
+    <text x="222" y="270">Hacker News</text>
 
     <rect x="328" y="244" width="102" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="340" y="270">OpenCorp.</text>
+    <text x="340" y="270">News</text>
 
     <rect x="210" y="296" width="108" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="222" y="322">Brandfetch</text>
+    <text x="222" y="322">Registries</text>
 
     <rect x="328" y="296" width="102" height="42" rx="6" fill="#171C22" stroke="#232931"/>
-    <text x="340" y="322">Wayback</text>
+    <text x="340" y="322">Archives</text>
   </g>
 
   <!-- analyzer -->
   <rect x="485" y="205" width="120" height="80" rx="8" fill="#171C22" stroke="#3DDC97" stroke-opacity="0.55"/>
   <text x="545" y="236" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#E7E9EC">Gemini</text>
-  <text x="545" y="254" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#3DDC97">analyzer</text>
+  <text x="545" y="254" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#3DDC97">analysis</text>
 
   <!-- outputs -->
   <rect x="645" y="160" width="125" height="62" rx="8" fill="#171C22" stroke="#232931"/>
@@ -67,6 +67,6 @@
     <path d="M605 255 H620 V290 H639" marker-end="url(#arrow)"/>
   </g>
 
-  <text x="40" y="452" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">Next.js 15 · TypeScript · PostgreSQL · Prisma · Inngest · Redis · Paddle</text>
-  <text x="40" y="472" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">auth · MFA · workspaces · watchlists · batch scans · API + webhooks</text>
+  <text x="40" y="452" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">Next.js 15 · TypeScript · PostgreSQL · Prisma · Inngest · Redis · Razorpay</text>
+  <text x="40" y="472" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6C7480">auth · MFA · workspaces · watchlists · exports · API + webhooks</text>
 </svg>

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WebFindzer | Omar Ansari</title>
-  <meta name="description" content="How WebFindzer collects public company information from eight sources into a cited research brief.">
+  <meta name="description" content="How WebFindzer turns public company changes into source-linked account intelligence briefs for B2B agencies.">
   <link rel="canonical" href="https://muhammadomaransari.github.io/projects/webfindzer.html">
   <meta name="theme-color" content="#0b0d10">
   <script>document.documentElement.classList.add("js");</script>
   <meta property="og:type" content="article">
   <meta property="og:title" content="WebFindzer | Case study">
-  <meta property="og:description" content="A research tool for B2B sales, live at webfindzer.com.">
+  <meta property="og:description" content="Account intelligence for B2B agencies: find the signal, follow the evidence.">
   <meta property="og:image" content="https://muhammadomaransari.github.io/assets/img/og.png">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,13 +47,13 @@
         <a class="back-link" href="../index.html#projects">← all projects</a>
         <p class="kicker">03 // product</p>
         <h1>WebFindzer</h1>
-        <p class="case-lede">WebFindzer is a research tool for B2B sales. You enter a company domain, and it collects public information from eight sources into a brief with citations. It is live, with accounts, billing, and team workspaces.</p>
+        <p class="case-lede">Account intelligence for B2B agencies. Find the signal. Follow the evidence. WebFindzer turns public company changes into a source-linked brief and a talking point you can adapt. Enter a company domain to start, or explore the fictional Northstar Logistics specimen to inspect the evidence first.</p>
 
         <dl class="case-meta">
           <div><dt>Role</dt><dd>Product and architecture</dd></div>
           <div><dt>Timeline</dt><dd>2026</dd></div>
           <div><dt>Stack</dt><dd>Next.js, TypeScript, PostgreSQL</dd></div>
-          <div><dt>Status</dt><dd>Live, open beta</dd></div>
+          <div><dt>Status</dt><dd>Live; new subscriptions paused</dd></div>
         </dl>
 
         <div class="verify">
@@ -65,43 +65,44 @@
     </header>
 
     <figure class="case-hero container">
-      <img src="../assets/img/webfindzer.jpg" alt="WebFindzer landing page: a company research brief with citations and a suggested talking point.">
-      <figcaption>The live product, with a sample brief and the chat panel.</figcaption>
+      <img src="../assets/img/webfindzer.jpg" alt="WebFindzer landing page: 'Find the signal. Follow the evidence.' above a fictional Northstar Logistics field report showing a hiring signal and a suggested talking point.">
+      <figcaption>The live homepage with the fictional Northstar Logistics specimen. New subscriptions are paused.</figcaption>
     </figure>
 
     <div class="case-body container">
       <div class="stat-row">
-        <div class="stat"><b>8</b><span>public sources aggregated</span></div>
-        <div class="stat"><b>9</b><span>scheduled / event jobs</span></div>
-        <div class="stat"><b>3</b><span>billing plans</span></div>
+        <div class="stat"><b>3</b><span>monthly plans: $29 / $79 / $199</span></div>
+        <div class="stat"><b>14</b><span>days of Pro features with a beta code</span></div>
+        <div class="stat"><b>20</b><span>briefs in the beta allowance</span></div>
       </div>
 
       <h2>01 // problem</h2>
-      <p>B2B research usually means opening a company's website, searching for news, checking GitHub and Hacker News, and looking up corporate records. The sources are public, but the process is repetitive and the notes often end up without citations.</p>
-      <p>WebFindzer automates that collection step. You enter a domain, and the tool gathers information from eight sources into a brief. Each claim links back to the page it came from, and the chat answers from the same set of sources.</p>
+      <p>B2B agencies need a reason to reach out that a prospect can check. Generic openers ask for time without naming anything observable, while manual research means reading careers pages, news, documentation, and registries and keeping track of where each claim came from.</p>
+      <p>WebFindzer turns public company changes into account intelligence. It looks for signals such as hiring, expansion, and product launches, links each claim back to the public page it came from, and suggests a talking point the agency can adapt in its own voice. The homepage demonstrates this with a fictional specimen, Northstar Logistics, whose sources use the <code>.example</code> domain.</p>
 
       <h2>02 // how it works</h2>
       <ul>
         <li><strong>Next.js 15 / React 19 / TypeScript</strong> single application, with Prisma over PostgreSQL and Tailwind for the interface.</li>
-        <li><strong>Eight public sources</strong>: ScrapingBee, SERP, GitHub, Hacker News, Google News, OpenCorporates, Brandfetch, and the Wayback Machine.</li>
-        <li><strong>Streamed scans</strong> with live progress, a 48-hour Redis cache, per-user quotas, and a provider-spend ceiling.</li>
-        <li><strong>Clemmy</strong>, an analyst powered by Gemini, answers follow-up questions about a scan.</li>
+        <li><strong>Public sources</strong>: company sites, careers pages, search, GitHub, Hacker News, news, corporate registries, and archives. Every claim in a brief links back to the public evidence it came from.</li>
+        <li><strong>Streamed research scans</strong> with live progress, a 48-hour Redis cache, per-user quotas, and a daily provider-spend budget.</li>
+        <li><strong>Clemmy</strong>, an analyst powered by Google Gemini, answers follow-up questions about a scan.</li>
         <li><strong>Auth</strong>: email/password, verification, reset, Google and GitHub OAuth, TOTP MFA, backup codes, and session management.</li>
-        <li><strong>Billing</strong>: Paddle checkout, signed webhook sync, grace periods, and a customer portal.</li>
-        <li><strong>Workspaces</strong>: members, roles, invites, owner-based billing; watchlists with scheduled rescans and weekly digests.</li>
-        <li><strong>Batch scans, compare, export, share links, API keys, outbound webhooks, admin stats, audit log, and retention purge.</strong></li>
+        <li><strong>Billing</strong>: Basic, Pro, and Enterprise plans in USD. Razorpay billing is deployed and verified for international USD payments. New subscriptions and standard trial activation are currently paused.</li>
+        <li><strong>Beta access</strong>: a valid single-use beta code gives 14 days of Pro features and up to 20 briefs without a card; access ends without an automatic charge.</li>
+        <li><strong>Workspaces</strong>: team seats, members, roles, invites, and shared research; watchlists with scheduled rescan and a weekly signal digest.</li>
+        <li><strong>Exports, compare, share links, API keys, signed outbound webhooks, admin stats, audit log, and retention purge.</strong></li>
       </ul>
 
       <p>I designed the product, the data model, and the security and billing requirements. The Next.js implementation was written with AI coding tools from my design, and I tested the flows.</p>
 
       <figure class="case-figure">
-        <img src="../assets/img/webfindzer-pipeline.svg" alt="Pipeline diagram: a company domain feeds eight public sources, a Gemini analyzer, a cited brief, and Clemmy follow-up chat.">
-        <figcaption>Every brief links back to its sources. The chat answers from the same pages.</figcaption>
+        <img src="../assets/img/webfindzer-pipeline.svg" alt="Pipeline diagram: a company domain feeds public sources including websites, careers, search, GitHub, Hacker News, news, registries, and archives into a Gemini analysis, a source-linked brief, and Clemmy follow-up chat.">
+        <figcaption>Each claim links back to a public source. The chat answers from the same pages.</figcaption>
       </figure>
 
       <h2>03 // what was difficult</h2>
       <p>One problem was handling missing integrations. If Redis is not configured, caching should be disabled without breaking the scan. If one source fails, the rest of the brief should still be generated. The integration diagnostics command checks each provider with free requests and does not print any keys.</p>
-      <p>Billing needed similar care. The trial only starts after Paddle sends a signed webhook confirming the subscription. Opening the checkout page is not enough. Webhook signatures are checked with a five-second timestamp tolerance, and subscription states are swept on a schedule rather than trusted from the client.</p>
+      <p>Billing needed similar care. Razorpay checkout is enabled only when the server has valid credentials and USD plan IDs. Orders and payments are checked server-side, webhook signatures are verified with HMAC-SHA-256, and subscription state is synchronized from the provider rather than trusted from the client. Account creation and checkout are separate: creating an account while checkout is paused does not start a trial or charge a card.</p>
       <p>The security work was mostly standard: httpOnly JWT sessions, bcrypt passwords, hashed backup codes, CSRF origin checks, rate limits, CSP and HSTS headers, and signed outbound webhooks with retries.</p>
 
       <h2>04 // results</h2>
@@ -111,23 +112,25 @@
         </thead>
         <tbody>
           <tr><td>Product</td><td class="num">live at webfindzer.com</td></tr>
+          <tr><td>Positioning</td><td class="num">account intelligence for B2B agencies</td></tr>
           <tr><td>Plans</td><td class="num">$29 / $79 / $199 per month</td></tr>
-          <tr><td>Trial</td><td class="num">7 days, 20 briefs</td></tr>
-          <tr><td>Background jobs</td><td class="num">9 scheduled / event-driven</td></tr>
+          <tr><td>Billing</td><td class="num">Razorpay USD; new subscriptions paused</td></tr>
+          <tr><td>Beta code</td><td class="num">14 days, up to 20 briefs</td></tr>
           <tr><td>CI</td><td class="num">migrations → typecheck → lint → tests → build</td></tr>
         </tbody>
       </table>
-      <p>The repository is private, so the live product is the main thing to look at. The deployment runs on Vercel with PostgreSQL, Redis, Inngest, Paddle, Resend, PostHog, and Sentry. Migrations are applied as a release step, not at runtime.</p>
+      <p>The repository is private, so the live product and the fictional sample are the main things to look at. The deployment runs on Vercel with PostgreSQL, Redis, Inngest, Razorpay, Resend, PostHog, and Sentry. Migrations are applied as a release step, not at runtime.</p>
 
       <h2>05 // limitations</h2>
       <ul>
         <li>The source code is private.</li>
-        <li>The product is in open beta. Provider coverage and the analyst's citations are still improving.</li>
-        <li>Scans only use public business information and avoid personal data.</li>
+        <li>New subscriptions and standard trial activation are currently paused. Open beta access is available with a valid single-use beta code for 14 days of Pro features and up to 20 briefs; new checkout is paused.</li>
+        <li>The Northstar Logistics specimen is fictional and illustrative; scans use public business information only and avoid personal data.</li>
+        <li>Source coverage and citation quality vary by company and are still improving.</li>
       </ul>
 
       <h2>06 // next steps</h2>
-      <p>More sources, and better citations from the analyst. I would also like to make the brief shorter without making it less useful. That's the part I'm still thinking about.</p>
+      <p>Broader source coverage and clearer evidence excerpts are the next things I would work on. I would also like to make the brief shorter without making it less useful. That's the part I'm still thinking about.</p>
     </div>
 
     <nav class="case-nav container" aria-label="Project navigation">

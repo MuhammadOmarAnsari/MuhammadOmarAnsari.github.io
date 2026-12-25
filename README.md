@@ -17,6 +17,8 @@ assets/resume.pdf           generated from resume.html
 assets/papers/phillm-technical-report.pdf         17-page technical report
 assets/papers/phieng-technical-report.pdf         22-page technical report
 assets/papers/xi-metric-877-technical-report.pdf  18-page technical report
+assets/papers/momentum-exit-risk-technical-report.pdf          18-page technical report
+assets/papers/rock-belts-to-share-prices-technical-report.pdf  37-page technical report
 assets/xi-metric-falsifiable-framework.pdf        15-page working note (v2.3)
 assets/img/xi-bifurcation.png                     toy simulation plot
 404.html                    not-found page
@@ -24,7 +26,7 @@ assets/img/xi-bifurcation.png                     toy simulation plot
 
 ## Technical reports
 
-`papers.html` lists three working technical reports. They are not peer-reviewed
+`papers.html` lists five working technical reports. They are not peer-reviewed
 publications.
 
 | Report | Pages | PDF | Source |
@@ -32,11 +34,14 @@ publications.
 | PhiLLM-School | 17 | `assets/papers/phillm-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/phillm-paper |
 | PhiEng | 22 | `assets/papers/phieng-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/phi_eng/tree/main/paper |
 | xi-metric-877 | 18 | `assets/papers/xi-metric-877-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/xi-metric-sim/tree/main/paper |
+| Momentum exits | 18 | `assets/papers/momentum-exit-risk-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/momentum-exit-risk |
+| From Rock Belts to Share Prices | 37 | `assets/papers/rock-belts-to-share-prices-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/rock-belts-to-share-prices |
 
 The PhiLLM and PhiEng case studies link their reports from the top action row.
-The home Research section links the xi-metric report and the v2.3 note. After
-rebuilding a report, copy the new PDF into `assets/papers/` and update the page
-count in `papers.html`, `index.html`, `resume.html`, and this README.
+The home Research section links the xi-metric report and the v2.3 note, plus the
+two new reports. After rebuilding a report, copy the new PDF into
+`assets/papers/` and update the page count in `papers.html`, `index.html`,
+`resume.html`, and this README.
 
 ## Research note
 
@@ -101,5 +106,6 @@ The site links both registries from the PhiEng card and case study.
 ## Notes
 
 - All content is static HTML/CSS; `assets/js/main.js` only handles the mobile menu, reveal animations, active nav, and footer year.
-- Project figures are SVG diagrams generated from the project docs; the WebFindzer image is a live screenshot of webfindzer.com. The research figure is the output of the toy simulation in `xi-metric-sim`.
+- Project figures are SVG diagrams generated from the project docs; the WebFindzer image is a fresh screenshot of webfindzer.com's live homepage. The research figure is the output of the toy simulation in `xi-metric-sim`.
+- WebFindzer copy should keep the current positioning ("Account intelligence for B2B agencies", "Find the signal. Follow the evidence.") and the fictional Northstar Logistics specimen. Billing status is paused: Razorpay USD billing is deployed and verified, but new subscriptions and standard trial activation are currently paused.
 - Colors and type tokens live at the top of `assets/css/style.css`.
