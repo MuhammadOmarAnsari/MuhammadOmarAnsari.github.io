@@ -12,15 +12,18 @@ Keep this copy in first person and consistent across the home page, the
 "About me" notes on `papers.html` and the case studies, `resume.html`, and the
 GitHub profile README:
 
-- Schools: 12th grade at **Ryan International School, Kandivali**; 10th grade
-  at **Ashok Academy**.
+- Schools: 12th grade at **Ryan International School, Kandivali** (11th–12th
+  subjects: Physics, Chemistry, Mathematics, English, Physical Education); 10th
+  grade at **Ashok Academy**.
 - Intended focus: a quantitative-finance-oriented major (mathematics,
   statistics, or computational finance, depending on the college) with a minor
   or dual major in geology or earth sciences. Omar is not aiming for a
   software-engineering major.
 - This is an extracurriculars site, not a college application. Do not publish
   academic results, grades, percentages, boards, GPA, or "Class of 2026"
-  anywhere in the HTML or PDFs.
+  anywhere in the HTML or PDFs, with one exception: the 10th-grade Certificates
+  of Excellence entry in Experience (five certificates: four for 90%+ in
+  individual subjects and one for 90%+ overall).
 - All six current projects should be represented: `momentum-exit-risk`,
   `rock-belts-to-share-prices`, `xi-metric-sim`, `PhiLLM-School`, `PhiEng`,
   and `WebFindzer`.

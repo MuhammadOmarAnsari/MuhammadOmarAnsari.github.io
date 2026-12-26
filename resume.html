@@ -136,11 +136,11 @@
       align-items: baseline;
     }
 
-    .edu-row + .edu-row { margin-top: 4px; }
+    .edu-item + .edu-item { margin-top: 7px; }
 
     .edu-school { font-weight: 600; font-size: 13px; }
     .edu-date { font-family: var(--mono); font-size: 9.5px; color: var(--muted); white-space: nowrap; }
-    .edu-detail { color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+    .edu-detail { color: var(--muted); font-size: 11.5px; margin: 2px 0 0; }
 
     .project { margin-bottom: 9px; }
 
@@ -247,13 +247,19 @@
 
     <section>
       <h2>Education</h2>
-      <div class="edu-row">
-        <span class="edu-school">Ryan International School, Kandivali</span>
-        <span class="edu-date">12th grade</span>
+      <div class="edu-item">
+        <div class="edu-row">
+          <span class="edu-school">Ryan International School, Kandivali</span>
+          <span class="edu-date">12th grade</span>
+        </div>
+        <p class="edu-detail">11th&ndash;12th subjects: Physics, Chemistry, Mathematics, English, Physical Education</p>
       </div>
-      <div class="edu-row">
-        <span class="edu-school">Ashok Academy</span>
-        <span class="edu-date">10th grade</span>
+      <div class="edu-item">
+        <div class="edu-row">
+          <span class="edu-school">Ashok Academy</span>
+          <span class="edu-date">10th grade</span>
+        </div>
+        <p class="edu-detail">Five Certificates of Excellence: 90%+ in four subjects and 90%+ overall</p>
       </div>
     </section>
 
