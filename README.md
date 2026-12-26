@@ -1,8 +1,29 @@
 # muhammadomaransari.github.io
 
-Personal portfolio for Omar Ansari. Dark, terminal-modern, no frameworks.
+Extracurricular site for Omar Ansari: quantitative finance and earth sciences,
+with project and research work in machine learning and systems. Dark,
+terminal-modern, no frameworks.
 
 Live target: **https://muhammadomaransari.github.io**
+
+## Bio and direction
+
+Keep this copy in first person and consistent across the home page, the
+"About me" notes on `papers.html` and the case studies, `resume.html`, and the
+GitHub profile README:
+
+- Schools: 12th grade at **Ryan International School, Kandivali**; 10th grade
+  at **Ashok Academy**.
+- Intended focus: a quantitative-finance-oriented major (mathematics,
+  statistics, or computational finance, depending on the college) with a minor
+  or dual major in geology or earth sciences. Omar is not aiming for a
+  software-engineering major.
+- This is an extracurriculars site, not a college application. Do not publish
+  academic results, grades, percentages, boards, GPA, or "Class of 2026"
+  anywhere in the HTML or PDFs.
+- All six current projects should be represented: `momentum-exit-risk`,
+  `rock-belts-to-share-prices`, `xi-metric-sim`, `PhiLLM-School`, `PhiEng`,
+  and `WebFindzer`.
 
 ## Pages
 
@@ -82,17 +103,27 @@ Then open `http://localhost:8000`.
 
 No Actions workflow is required. `.nojekyll` is included.
 
-## Placeholders to replace
+## Regenerate the resume PDF
 
-Search for these before launch:
+`resume.html` is laid out for one A4 page and lists both schools, the intended
+major/minor focus, and all six current projects.
 
-- `[School name]`, `[Board]`, `[Class 12 result]`, `[Class 10 result]` in `resume.html`
-- `[Hackathon / competition]`, `[Club / leadership role]`, `[Award / certification]` in `index.html`
-- The three lorem-ipsum timeline paragraphs in `index.html`
+Serve the folder (`python -m http.server 8000`) and open
+`http://localhost:8000/resume.html` to click **Save as PDF**, or print it with
+headless Chrome from the repository root:
 
-Then regenerate the PDF: serve the folder (`python -m http.server 8000`), open
-`http://localhost:8000/resume.html`, and click **Save as PDF**. The page is already
-styled for one A4 page.
+```bash
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=assets/resume.pdf --virtual-time-budget=6000 file:///C:/Users/Omar/MuhammadOmarAnsari.github.io/resume.html
+```
+
+Check that the result is still one page and that the text extracts cleanly.
+
+## Placeholders
+
+No bracket placeholders or lorem-ipsum copy remain in `index.html`,
+`resume.html`, or the case studies. The old school/board/result placeholders
+and the sample Experience/Awards entries were removed. If new placeholder
+copy is added, search for `[` and `placeholder` before publishing.
 
 ## Published packages
 

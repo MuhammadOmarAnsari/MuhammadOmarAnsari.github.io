@@ -117,6 +117,18 @@
       font-weight: 500;
     }
 
+    .focus {
+      margin: 11px 0 0;
+      padding: 8px 12px;
+      border-left: 2px solid var(--accent);
+      background: #f6f8f9;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .focus b { color: var(--ink); font-weight: 600; }
+
     .edu-row {
       display: flex;
       justify-content: space-between;
@@ -124,16 +136,19 @@
       align-items: baseline;
     }
 
+    .edu-row + .edu-row { margin-top: 4px; }
+
     .edu-school { font-weight: 600; font-size: 13px; }
     .edu-date { font-family: var(--mono); font-size: 9.5px; color: var(--muted); white-space: nowrap; }
     .edu-detail { color: var(--muted); font-size: 11.5px; margin-top: 2px; }
 
-    .project { margin-bottom: 10px; }
+    .project { margin-bottom: 9px; }
 
     .project-head {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
-      gap: 14px;
+      gap: 1px 14px;
       align-items: baseline;
     }
 
@@ -196,6 +211,9 @@
         box-shadow: none;
       }
       a { color: inherit; text-decoration: none; }
+      section { margin-top: 12px; }
+      .project { margin-bottom: 7px; }
+      li { line-height: 1.35; }
     }
 
     @media (max-width: 720px) {
@@ -215,7 +233,7 @@
     <header>
       <div>
         <h1>Omar Ansari</h1>
-        <p class="headline">Developer · Mumbai · Class of 2026</p>
+        <p class="headline">Quantitative finance &amp; earth sciences &middot; Mumbai</p>
       </div>
       <div class="contact">
         Mumbai, India<br>
@@ -225,27 +243,64 @@
       </div>
     </header>
 
+    <p class="focus"><b>Focus:</b> I'm aiming for a quantitative-finance-oriented major &mdash; mathematics, statistics, or computational finance, depending on the college &mdash; alongside a minor or dual major in geology or earth sciences.</p>
+
     <section>
       <h2>Education</h2>
       <div class="edu-row">
-        <span class="edu-school"><span class="placeholder">[School name]</span>, <span class="placeholder">[Board]</span></span>
-        <span class="edu-date">Class of 2026</span>
+        <span class="edu-school">Ryan International School, Kandivali</span>
+        <span class="edu-date">12th grade</span>
       </div>
-      <div class="edu-detail">Class 12: <span class="placeholder">[result]</span> · Class 10: <span class="placeholder">[result]</span> · Coursework: Computer Science, Mathematics, Physics</div>
+      <div class="edu-row">
+        <span class="edu-school">Ashok Academy</span>
+        <span class="edu-date">10th grade</span>
+      </div>
     </section>
 
     <section>
-      <h2>Projects</h2>
+      <h2>Selected Projects &amp; Research</h2>
 
       <div class="project">
         <div class="project-head">
-          <span class="project-title">PhiLLM-School | sparse mixture-of-experts model</span>
+          <span class="project-title">momentum-exit-risk | conditional momentum exits</span>
+          <span class="project-links">github.com/MuhammadOmarAnsari/momentum-exit-risk</span>
+        </div>
+        <p class="project-sub">Historical simulation &middot; U.S. equities &middot; Report 4 (18 pages)</p>
+        <ul>
+          <li>Wrote an 18-page report across 27 research iterations: a volatility veto reduced maximum drawdown from 24.41% to 22.39% over 2012&ndash;2025 and improved mean returns on the worst 5% of days by 0.14 points; the evidence is conditional, and annual selection did not reproduce the retrospective combination.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">rock-belts-to-share-prices | geology and markets</span>
+          <span class="project-links">github.com/MuhammadOmarAnsari/rock-belts-to-share-prices</span>
+        </div>
+        <p class="project-sub">Economic geology &middot; Indian GDP and equities &middot; Report 5 (37 pages)</p>
+        <ul>
+          <li>Wrote a 37-page synthesis connecting Himalayan hydropower and Gondwana coal to Indian GDP and listed equities: a 71-station case study, 5,484 seasonal forecast windows, and event studies whose four pointwise 95% intervals all included zero; retrospective and descriptive.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">xi-metric-877 | network-stability model</span>
+          <span class="project-links">github.com/MuhammadOmarAnsari/xi-metric-sim</span>
+        </div>
+        <p class="project-sub">Bell number B<sub>7</sub> &middot; partition combinatorics &middot; Report 3 (18 pages)</p>
+        <ul>
+          <li>Wrote a 15-page working note and a formal report on the 877 partitions of a 7-element set, a toy &Xi; stability score, a synthetic 877-node simulation, and a proposed AUROC falsification test that has not been run.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <span class="project-title">PhiLLM-School | sparse mixture-of-experts math model</span>
           <span class="project-links">huggingface.co/HeckinWihOmar/PhiLLM-School</span>
         </div>
-        <p class="project-sub">PyTorch · mixture-of-experts · synthetic, verifier-checked data</p>
+        <p class="project-sub">PyTorch &middot; 9.108B total / 264.4M active parameters &middot; Report 1 (17 pages)</p>
         <ul>
-          <li>Designed a 9.108B-parameter sparse MoE with a frozen shared trunk, 111 routed experts, and top-2 routing; only 264.4M parameters are active per token.</li>
-          <li>Runs inference in the 6 GB laptop-GPU class via memory-mapped expert weights; 97.6% in-distribution and 90.9% OOD exact match on synthetic-template probes.</li>
+          <li>Designed a sparse MoE with a frozen shared trunk, 111 routed experts, and top-2 routing; only 264.4M parameters are active per token, and it reaches 97.6% in-distribution / 90.9% OOD exact match on synthetic-template probes (not GSM8K or MATH).</li>
         </ul>
       </div>
 
@@ -254,10 +309,9 @@
           <span class="project-title">PhiEng | deterministic 2D/3D physics engine</span>
           <span class="project-links">github.com/MuhammadOmarAnsari/phi_eng</span>
         </div>
-        <p class="project-sub">Rust · C# version · C ABI · SAT / GJK / EPA · SPH fluids</p>
+        <p class="project-sub">Rust &middot; C# mirror &middot; C ABI &middot; Report 2 (22 pages)</p>
         <ul>
-          <li>Designed a seven-crate Rust engine with tiered broadphase, joints, snapshots, and a C# version; exposed the core through a C ABI and published on crates.io and NuGet.</li>
-          <li>Kept the simulation bit-exact with IEEE-exact trig and deterministic iteration. 13/13 brutal tests pass with byte-identical physics readings on Windows and Linux.</li>
+          <li>Designed a seven-crate Rust workspace, a C# mirror, and a C ABI; published on crates.io and NuGet. 13/13 brutal tests pass with byte-identical physics readings on Windows and Linux.</li>
         </ul>
       </div>
 
@@ -266,47 +320,24 @@
           <span class="project-title">WebFindzer | Account intelligence for B2B agencies</span>
           <span class="project-links">webfindzer.com</span>
         </div>
-        <p class="project-sub">Next.js 15 · TypeScript · PostgreSQL · Gemini · Razorpay</p>
+        <p class="project-sub">Next.js 15 &middot; TypeScript &middot; PostgreSQL &middot; Gemini &middot; Razorpay</p>
         <ul>
-          <li>Designed a live product that turns public company changes into source-linked account intelligence briefs and talking points for B2B agencies, with follow-up chat, workspaces, and watchlists.</li>
-          <li>Directed implementation of OAuth and TOTP MFA, Razorpay billing for international USD payments (deployed and verified; new subscriptions and standard trial activation paused), API keys, outbound webhooks, and nine scheduled or event-driven background jobs.</li>
+          <li>Designed a live product that turns public company changes into source-linked account intelligence briefs for B2B agencies, with follow-up chat, workspaces, and watchlists. Directed OAuth/TOTP MFA, API keys, webhooks, scheduled jobs, and billing. Razorpay billing is deployed and verified for international USD payments. New subscriptions and standard trial activation are currently paused.</li>
         </ul>
       </div>
 
-      <p class="project-note">AI coding tools implemented the code from my designs; I verified the results.</p>
+      <p class="project-note">AI coding tools implemented the code from my designs; I verified the results. Reports 1&ndash;5 are listed at muhammadomaransari.github.io/papers.html.</p>
     </section>
 
     <section>
-      <h2>Research</h2>
-      <div class="project">
-        <div class="project-head">
-          <span class="project-title">xi-metric-sim | network-stability model</span>
-          <span class="project-links">github.com/MuhammadOmarAnsari/xi-metric-sim</span>
-        </div>
-        <p class="project-sub">Bell number B7 · partition combinatorics · toy Xi simulation</p>
-        <ul>
-          <li>Wrote a 15-page working note and an 18-page technical report on the 877 partitions of a 7-element set, a toy Xi stability score, and a synthetic 877-node simulation, with a pre-specified AUROC falsification test.</li>
-          <li>Built a small Python simulation that enumerates the 877 partitions and plots Xi on synthetic data. This is a toy model, not an empirical study.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Skills</h2>
-      <div class="skills-line"><b>Languages:</b> Python, Rust, C#, TypeScript, C</div>
-      <div class="skills-line"><b>ML / data:</b> PyTorch, tokenizers, CUDA, synthetic data pipelines</div>
-      <div class="skills-line"><b>Systems:</b> PostgreSQL, Prisma, Redis, Inngest, Linux, Git, CI/CD</div>
-    </section>
-
-    <section>
-      <h2>Awards &amp; Activities</h2>
-      <div class="award"><span><span class="placeholder">[Hackathon / competition, placement]</span></span><span class="placeholder">2026</span></div>
-      <div class="award"><span><span class="placeholder">[Club / leadership role]</span></span><span class="placeholder">2025</span></div>
-      <div class="award"><span><span class="placeholder">[Award / certification]</span></span><span class="placeholder">2024</span></div>
+      <h2>Skills &amp; Methods</h2>
+      <div class="skills-line"><b>Quantitative finance:</b> historical simulation, downside and drawdown risk, tail analysis, event studies, paired bootstrap intervals</div>
+      <div class="skills-line"><b>Earth sciences:</b> economic geology, Gondwana stratigraphy, Himalayan hydropower, coal-resource and energy systems</div>
+      <div class="skills-line"><b>Programming:</b> Python, Rust, C#, TypeScript, C &middot; PyTorch, CUDA, synthetic data &middot; PostgreSQL, Prisma, Redis, Linux, Git, CI/CD</div>
     </section>
 
     <div class="foot">
-      <span>Code and case studies: muhammadomaransari.github.io</span>
+      <span>Projects, reports, and case studies: muhammadomaransari.github.io</span>
       <span>References available on request</span>
     </div>
   </main>
