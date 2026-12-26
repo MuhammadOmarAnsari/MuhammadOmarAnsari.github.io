@@ -38,15 +38,17 @@ publications.
 | From Rock Belts to Share Prices | 37 | `assets/papers/rock-belts-to-share-prices-technical-report.pdf` | https://github.com/MuhammadOmarAnsari/rock-belts-to-share-prices |
 
 The PhiLLM and PhiEng case studies link their reports from the top action row.
-The home Research section links the xi-metric report and the v2.3 note, plus the
-two new reports. After rebuilding a report, copy the new PDF into
+The home Research section features the xi-metric working note and formal report,
+then lists all five technical reports with page counts, PDF links, and source
+links (`#research-reports`). After rebuilding a report, copy the new PDF into
 `assets/papers/` and update the page count in `papers.html`, `index.html`,
 `resume.html`, and this README.
 
 ## Research note
 
 The home page has a `#research` section with the 15-page working note and the
-18-page formal report. The v2.3 note is
+18-page formal report, followed by the toy simulation figure and the list of all
+five technical reports. The v2.3 note is
 `assets/xi-metric-falsifiable-framework.pdf`; the formal report is
 `assets/papers/xi-metric-877-technical-report.pdf`.
 
