@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PhiEng | Omar Ansari</title>
-  <meta name="description" content="How PhiEng keeps a 2D and 3D physics engine deterministic across Windows and Linux.">
+  <meta name="description" content="How PhiEng keeps a 2D and 3D physics engine deterministic on Windows and Linux.">
   <link rel="canonical" href="https://muhammadomaransari.github.io/projects/phieng.html">
   <meta name="theme-color" content="#0b0d10">
   <script>document.documentElement.classList.add("js");</script>
@@ -47,7 +47,7 @@
         <a class="back-link" href="../index.html#projects">← all projects</a>
         <p class="kicker">02 // systems</p>
         <h1>PhiEng</h1>
-        <p class="case-lede">PhiEng is a 2D and 3D physics engine with SPH fluids. The core is written in Rust, with a C# version that follows the same algorithms and a C ABI for P/Invoke. The main goal is for the same scene to produce the same result every time.</p>
+        <p class="case-lede">PhiEng is a 2D and 3D physics engine with SPH fluids. It has a Rust core, a C# version that follows the same algorithms, and a C ABI for P/Invoke. The main goal is simple: the same scene should produce the same result every time.</p>
 
         <dl class="case-meta">
           <div><dt>Role</dt><dd>Design, constraints, and tests</dd></div>
@@ -81,8 +81,8 @@
       </div>
 
       <h2>01 // problem</h2>
-      <p>Physics engines usually allow small differences between runs. Floating-point drift, hash-map order, and platform math functions can all change the result. For a game that is usually fine, but for replays, rollback, or regression tests it is a problem.</p>
-      <p>PhiEng is built to avoid that. The same scene, run for the same number of steps, should produce the same output on every platform. That requirement affects the math library, the broadphase, the solver, and the snapshot format.</p>
+      <p>Physics engines usually allow small differences between runs. Floating-point drift, hash-map order, and platform math functions can all change the result. For a game, that's usually fine, but for replays, rollback, or regression tests, it's a problem.</p>
+      <p>PhiEng is built to avoid that. The same scene, run for the same number of steps, should produce the same output on every platform. That requirement shapes the math library, the broadphase, the solver, and the snapshot format.</p>
 
       <h2>02 // how it works</h2>
       <ul>
@@ -94,16 +94,16 @@
         <li><strong>C# version</strong> that follows the Rust algorithms iteration for iteration, plus a C ABI (<code>phieng_world_*</code>, <code>phieng_world3_*</code>).</li>
       </ul>
 
-      <p>I designed the workspace, the determinism constraints, and the test criteria. The implementation was written with AI coding tools from my design, and I verified the parity and stress tests.</p>
+      <p>I designed the workspace, the determinism constraints, and the test criteria. AI coding tools wrote the code from my design. I wrote and verified the stress and parity tests.</p>
 
       <figure class="case-figure">
         <img src="../assets/img/phieng-bench.svg" alt="Terminal output showing 13 brutal stress tests passing and byte-identical physics readings between Windows x64 and Linux x64.">
-        <figcaption>The brutal suite runs in release mode. It prints physics readings, not just pass or fail.</figcaption>
+        <figcaption>The brutal suite runs in release mode. It prints the actual physics readings instead of only pass or fail.</figcaption>
       </figure>
 
       <h2>03 // what was difficult</h2>
-      <p>Determinism came down to a number of small decisions. The engine does not call the platform's <code>sin</code>, <code>cos</code>, or <code>atan2</code>. Those functions are built from IEEE-exact operations instead, so the same scene follows the same path on Windows and Linux. Hash-map iteration was also removed from the broadphase, because the order in which bodies were inserted could change the result. Snapshot files are versioned and fuzzed, so an old file either loads correctly or is rejected.</p>
-      <p>The collision code needed its own rules. EPA only starts from a strictly containing tetrahedron, with the origin and every opposite vertex bounded off every face by <code>1e-4</code>. If it cannot find one, it returns no contact instead of guessing a depth. On the solver side, capping the Baumgarte bias at 2.0 m/s reduced deep-overlap ejection from 10.7 m/s to 2.0 m/s, and shallow contacts stayed bit-identical.</p>
+      <p>Determinism came down to several small decisions. The engine doesn't call the platform's <code>sin</code>, <code>cos</code>, or <code>atan2</code>. Those functions are built from IEEE-exact operations instead, so the same scene follows the same path on Windows and Linux. The broadphase also avoids hash-map iteration, because the order in which bodies were inserted could change the result. Snapshot files are versioned and fuzzed, so an old file either loads correctly or gets rejected.</p>
+      <p>The collision code needed its own rules. EPA only starts from a strictly containing tetrahedron, with the origin and every opposite vertex bounded off every face by <code>1e-4</code>. If it can't find one, it returns no contact instead of guessing a depth. On the solver side, capping the Baumgarte bias at 2.0 m/s reduced deep-overlap ejection from 10.7 m/s to 2.0 m/s, and shallow contacts stayed bit-identical.</p>
 
       <h2>04 // results</h2>
       <table class="case-table">
@@ -120,8 +120,8 @@
           <tr><td>Cross-platform parity</td><td class="num">Windows == Linux, byte-identical</td></tr>
         </tbody>
       </table>
-      <p>The broadphase overhaul cut the 2D pile benchmark (1,500 bodies) from 2.45 to 0.57 ms/step, a 77% reduction. Thermal, nuclear, fuzzing, and tier-performance suites were also run on Windows x64 and Linux x64. Every physics reading matched byte for byte. Only the wall-clock timings differed.</p>
-      <p>The seven Rust crates are published on crates.io, and the eight C# packages are on NuGet, both at 0.5.0.</p>
+      <p>The broadphase overhaul cut the 2D pile benchmark (1,500 bodies) from 2.45 to 0.57 ms/step, a 77% reduction. I also ran the thermal, nuclear, fuzzing, and tier-performance suites on Windows x64 and Linux x64. Every physics reading matched byte for byte. Only the wall-clock timings differed.</p>
+      <p>Both releases are at 0.5.0: seven Rust crates on crates.io and eight C# packages on NuGet.</p>
 
       <h2>05 // limitations</h2>
       <ul>
@@ -131,11 +131,11 @@
       </ul>
 
       <h2>06 // next steps</h2>
-      <p>I want to fix mesh contact manifolds, since mesh-vs-mesh stacking still sinks. After that, a GPU broadphase and more joint types. The stress suite stays the contract: if a pinned trajectory hash moves, the build fails.</p>
+      <p>I want to fix mesh contact manifolds, since mesh-vs-mesh stacking still sinks. After that, I'd like to add a GPU broadphase and more joint types. The stress suite stays the contract: if a pinned trajectory hash moves, the build fails.</p>
     </div>
 
     <aside class="author-note container reveal" aria-label="About me">
-      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali &mdash; where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th &mdash; and 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major &mdash; mathematics, statistics, or computational finance, depending on the college &mdash; alongside a minor or dual major in geology or earth sciences.</p>
+      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali, where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th. Before that, I finished 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major (mathematics, statistics, or computational finance, depending on the college), with a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.</p>
     </aside>
 
     <nav class="case-nav container" aria-label="Project navigation">

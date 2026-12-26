@@ -93,7 +93,7 @@
         <li><strong>Exports, compare, share links, API keys, signed outbound webhooks, admin stats, audit log, and retention purge.</strong></li>
       </ul>
 
-      <p>I designed the product, the data model, and the security and billing requirements. The Next.js implementation was written with AI coding tools from my design, and I tested the flows.</p>
+      <p>I designed the product, the data model, and the security and billing requirements. AI coding tools wrote the Next.js app from my design, and I tested the flows.</p>
 
       <figure class="case-figure">
         <img src="../assets/img/webfindzer-pipeline.svg" alt="Pipeline diagram: a company domain feeds public sources including websites, careers, search, GitHub, Hacker News, news, registries, and archives into a Gemini analysis, a source-linked brief, and Clemmy follow-up chat.">
@@ -101,8 +101,8 @@
       </figure>
 
       <h2>03 // what was difficult</h2>
-      <p>One problem was handling missing integrations. If Redis is not configured, caching should be disabled without breaking the scan. If one source fails, the rest of the brief should still be generated. The integration diagnostics command checks each provider with free requests and does not print any keys.</p>
-      <p>Billing needed similar care. Razorpay checkout is enabled only when the server has valid credentials and USD plan IDs. Orders and payments are checked server-side, webhook signatures are verified with HMAC-SHA-256, and subscription state is synchronized from the provider rather than trusted from the client. Account creation and checkout are separate: creating an account while checkout is paused does not start a trial or charge a card.</p>
+      <p>One problem was handling missing integrations. If Redis isn't configured, caching should switch off without breaking the scan. If one source fails, the rest of the brief should still get generated. The integration diagnostics command checks each provider with free requests and doesn't print any keys.</p>
+      <p>Billing needed similar care. Razorpay checkout is enabled only when the server has valid credentials and USD plan IDs. Orders and payments are checked server-side, webhook signatures are verified with HMAC-SHA-256, and subscription state is synchronized from the provider rather than trusted from the client. Account creation and checkout are separate: creating an account while checkout is paused doesn't start a trial or charge a card.</p>
       <p>The security work was mostly standard: httpOnly JWT sessions, bcrypt passwords, hashed backup codes, CSRF origin checks, rate limits, CSP and HSTS headers, and signed outbound webhooks with retries.</p>
 
       <h2>04 // results</h2>
@@ -130,11 +130,11 @@
       </ul>
 
       <h2>06 // next steps</h2>
-      <p>Broader source coverage and clearer evidence excerpts are the next things I would work on. I would also like to make the brief shorter without making it less useful. That's the part I'm still thinking about.</p>
+      <p>Broader source coverage and clearer evidence excerpts are the next things I'd work on. I'd also like to make the brief shorter without making it less useful. That's the part I'm still thinking about.</p>
     </div>
 
     <aside class="author-note container reveal" aria-label="About me">
-      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali &mdash; where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th &mdash; and 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major &mdash; mathematics, statistics, or computational finance, depending on the college &mdash; alongside a minor or dual major in geology or earth sciences.</p>
+      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali, where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th. Before that, I finished 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major (mathematics, statistics, or computational finance, depending on the college), with a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.</p>
     </aside>
 
     <nav class="case-nav container" aria-label="Project navigation">

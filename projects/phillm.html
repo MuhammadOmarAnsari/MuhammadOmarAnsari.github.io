@@ -78,19 +78,19 @@
 
       <h2>01 // problem</h2>
       <p>The idea for PhiLLM-School came from a hardware limit. I wanted to run a large model on the 6 GB GPU in my laptop, so I kept most of the weights out of memory.</p>
-      <p>The model uses sparse mixture-of-experts. It has 9.108B parameters in total, but only 264.4M are active for each token. The rest of the project was building the tokenizer, training data, router, evaluation, and inference code around that design.</p>
+      <p>The model uses sparse mixture-of-experts. It has 9.108B parameters in total, but only 264.4M are active for each token. The rest of the project was the tokenizer, training data, router, evaluation, and inference code around that design.</p>
 
       <h2>02 // how it works</h2>
       <ul>
         <li><strong>Frozen shared trunk</strong> with an always-on shared expert, plus <strong>111 routed expert columns</strong>.</li>
         <li><strong>Top-2 routing</strong>: two skill groups are selected, with one difficulty-band expert per group. Only the trunk, shared expert, router, and the two selected experts are loaded at inference time.</li>
         <li><strong>Digit-split BPE tokenizer</strong> with a 1,109-token vocabulary, designed for arithmetic rather than natural language.</li>
-        <li><strong>Synthetic, verifier-checked training data</strong>: 111 fine-grained math domains across 8 cores, 249.1M training tokens, every example checked with exact arithmetic, SymPy, or a domain-specific verifier.</li>
+        <li><strong>Synthetic, verifier-checked training data</strong>: 111 fine-grained math domains grouped into 8 cores, with 249.1M training tokens; every example is checked with exact arithmetic, SymPy, or a domain-specific verifier.</li>
         <li><strong>Memory-mapped expert weights</strong>, so the full expert set does not need to sit in VRAM at once.</li>
         <li><strong>512-token context</strong>, bfloat16 inference, Apache-2.0 model license.</li>
       </ul>
 
-      <p>I designed the architecture, data pipeline, and evaluation criteria. The training and inference code was implemented with AI coding tools from my design, and I verified the results.</p>
+      <p>I designed the architecture, data pipeline, and evaluation criteria. AI coding tools wrote the training and inference code from my design; I wrote and verified the tests and the results.</p>
 
       <figure class="case-figure">
         <img src="../assets/img/phillm-evals.svg" alt="Bar chart: 97.57% in-distribution, 99.37% tool-assisted, 93.09% paraphrased, 90.86% out-of-distribution exact match.">
@@ -124,11 +124,11 @@
       </ul>
 
       <h2>06 // next steps</h2>
-      <p>I would like to improve routing when the questions don't look like the training data, and try a longer context. I also want an evaluation harness that can be compared with public math benchmarks without hiding the synthetic-template gap.</p>
+      <p>I'd like to improve routing when questions don't look like the training data, and try a longer context. I also want an evaluation harness I can compare with public math benchmarks without hiding the synthetic-template gap.</p>
     </div>
 
     <aside class="author-note container reveal" aria-label="About me">
-      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali &mdash; where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th &mdash; and 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major &mdash; mathematics, statistics, or computational finance, depending on the college &mdash; alongside a minor or dual major in geology or earth sciences.</p>
+      <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali, where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th. Before that, I finished 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major (mathematics, statistics, or computational finance, depending on the college), with a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.</p>
     </aside>
 
     <nav class="case-nav container" aria-label="Project navigation">

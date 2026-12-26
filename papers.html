@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Technical Reports | Omar Ansari</title>
-  <meta name="description" content="Five technical reports on PhiLLM-School, PhiEng, xi-metric-877, momentum exits, and Himalayan hydropower and Gondwana coal, with PDFs and source links.">
+  <meta name="description" content="Five working technical reports I've written on machine learning, systems, quantitative finance, and India's geology and hydropower, with PDFs and source links.">
   <link rel="canonical" href="https://muhammadomaransari.github.io/papers.html">
   <meta name="theme-color" content="#0b0d10">
   <script>document.documentElement.classList.add("js");</script>
@@ -54,7 +54,7 @@
         <a class="back-link" href="index.html">← home</a>
         <p class="kicker">// papers</p>
         <h1>Technical Reports</h1>
-        <p class="case-lede">Five working reports across quantitative finance, geology and markets, machine learning, and systems. They are technical reports, not peer-reviewed publications.</p>
+        <p class="case-lede">I've written five working technical reports on quantitative finance, geology and markets, machine learning, and systems. None of them has been peer-reviewed.</p>
         <div class="verify">
           <a href="#phillm">PhiLLM-School</a>
           <a href="#phieng">PhiEng</a>
@@ -69,7 +69,7 @@
       <div class="container">
         <aside class="research-caveat paper-note">
           <h3>Scope and authorship</h3>
-          <p>Working technical reports, not peer-reviewed publications. Each report states its own data, method, and AI-assistance disclosures. Reports 1–3 are project reports designed by the author and implemented with AI coding tools. Reports 4 and 5 are research studies whose simulation, analysis, and drafting involved substantial AI assistance, as described in the reports. Text is licensed CC BY 4.0; code licenses are stated in each repository.</p>
+          <p>These are working technical reports, not peer-reviewed publications. Each one states its own data, method, and AI use. Reports 1&ndash;3 are project reports: I designed the projects and used AI coding tools to write the code. For Report 4, OpenAI Codex generated substantial portions of the simulation and analysis code, ran the simulations, produced the figures, and edited the manuscript. I designed the study, wrote the manuscript, and carried out the numerical checks. For Report 5, ChatGPT and Codex helped with source discovery, extraction, analysis, figure preparation, drafting, and integration. Text is licensed CC BY 4.0; code licenses are in each repository.</p>
         </aside>
 
         <div class="paper-list">
@@ -78,7 +78,7 @@
             <div class="paper-body">
               <p class="kicker">Report 1 · machine learning</p>
               <h3>PhiLLM-School: A Sparse Mixture-of-Experts Math Language Model for a 6 GB GPU</h3>
-              <p class="paper-abstract">PhiLLM-School is a 9.108B-parameter sparse mixture-of-experts model with a 264.4M active path per token. It is trained on 249.1M tokens of verifier-checked synthetic math data and evaluated on a synthetic-template test set: 97.57% exact match model-only in distribution, 99.37% tool-assisted, 93.09% on paraphrases, and 90.86% on a difficulty-shifted probe. The report covers the architecture, data pipeline, lazy expert loading, and the 33.3% out-of-distribution routing result. It is not a claim of general math reasoning.</p>
+              <p class="paper-abstract">PhiLLM-School is a 9.108B-parameter sparse mixture-of-experts model that keeps 264.4M parameters active per token. I trained it on 249.1M tokens of verifier-checked synthetic math data and tested it on synthetic-template probes: 97.57% exact match model-only in distribution, 99.37% with tools, 93.09% on paraphrases, and 90.86% on a difficulty-shifted probe. The report walks through the architecture, data pipeline, lazy expert loading, and the 33.3% out-of-distribution routing result. It doesn't claim general math reasoning.</p>
               <p class="paper-meta"><span>17 pages</span><span>Report 1 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
               <div class="links paper-actions">
                 <a class="btn btn-primary" href="assets/papers/phillm-technical-report.pdf">Download PDF ↓</a>
@@ -106,7 +106,7 @@
             <div class="paper-body">
               <p class="kicker">Report 2 · systems</p>
               <h3>PhiEng: Deterministic Cross-Language Physics with SPH, Electromagnetics, and Quantum Extensions</h3>
-              <p class="paper-abstract">PhiEng is a deterministic 2D and 3D physics engine with a seven-crate Rust workspace, a C# mirror, and a C ABI. It covers SAT and GJK/EPA collision, four broadphase modes, sequential impulses, SPH fluids, electromagnetics, thermal and nuclear layers, and a quantum simulator. The report documents the determinism contract, 13/13 brutal tests, 20,000+ snapshot fuzz cases, and the 2.45 to 0.57 ms/step 2D pile result. It also records the mesh-stacking and CCD-off tunneling limits.</p>
+              <p class="paper-abstract">PhiEng is a deterministic 2D and 3D physics engine. It has a seven-crate Rust workspace, a C# mirror that follows the same algorithms, and a C ABI. It handles SAT and GJK/EPA collision, four broadphase modes, sequential impulses, SPH fluids, electromagnetics, thermal and nuclear layers, and a quantum simulator. The report spells out the determinism contract, 13/13 brutal tests, 20,000+ snapshot fuzz cases, and the 2.45 to 0.57 ms/step 2D pile result. It also records the limits: mesh stacking still sinks, and impacts can tunnel with CCD off.</p>
               <p class="paper-meta"><span>22 pages</span><span>Report 2 · v0.5.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
               <div class="links paper-actions">
                 <a class="btn btn-primary" href="assets/papers/phieng-technical-report.pdf">Download PDF ↓</a>
@@ -135,7 +135,7 @@
             <div class="paper-body">
               <p class="kicker">Report 3 · combinatorial model</p>
               <h3>xi-metric-877: A Combinatorial Network-Stability Model with a Falsifiable AUROC Protocol</h3>
-              <p class="paper-abstract">xi-metric-877 maps the 877 partitions of a 7-element set (the Bell number B<sub>7</sub>) to a network of law-nodes and defines a stability score &Xi; from entropy and correlation. The report proves the combinatorial facts, derives a Lyapunov energy for a gradient-flow model, and presents a synthetic 877-node simulation. It also states a proposed AUROC falsification protocol with a 0.85 threshold and a public retraction commitment. The protocol has not been run; the consciousness interpretation is speculative.</p>
+              <p class="paper-abstract">xi-metric-877 maps the 877 partitions of a 7-element set (the Bell number B<sub>7</sub>) onto a network of law-nodes and defines a stability score &Xi; from entropy and correlation. The report proves the combinatorial facts, derives a Lyapunov energy for a gradient-flow model, and includes a synthetic 877-node simulation. It also lays out a proposed AUROC falsification test with a 0.85 threshold and a public retraction commitment. I haven't run the protocol yet, and the consciousness reading is speculative.</p>
               <p class="paper-meta"><span>18 pages</span><span>Report 3 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
               <div class="links paper-actions">
                 <a class="btn btn-primary" href="assets/papers/xi-metric-877-technical-report.pdf">Download PDF ↓</a>
@@ -163,7 +163,7 @@
             <div class="paper-body">
               <p class="kicker">Report 4 · finance</p>
               <h3>When should momentum investors delay a sale? Volatility, drawdowns and selection risk in U.S. equities</h3>
-              <p class="paper-abstract">Can a volatility limit reduce the cost of delaying a momentum exit? Across 27 research iterations, the cleanest comparison changes one decision in a concentrated U.S. equity portfolio. During 2012–2025, a volatility veto reduced maximum drawdown from 24.41% to 22.39% and improved mean returns on the worst 5% of days by 0.14 percentage points. The growth advantage was imprecise, the largest historical drawdown benefit depended on decisions during 2007–2009, and annual selection failed to reproduce a retrospective combination's advantage. The evidence supports further testing of conditional exits and cautions against inferring persistent outperformance.</p>
+              <p class="paper-abstract">Can a volatility limit reduce the cost of delaying a momentum exit? This question runs through 27 research iterations; the cleanest comparison changes one decision in a concentrated U.S. equity portfolio. From 2012 to 2025, a volatility veto cut maximum drawdown from 24.41% to 22.39% and improved mean returns on the worst 5% of days by 0.14 percentage points. The growth advantage was imprecise. The largest historical drawdown benefit relied on decisions during 2007–2009, and annual selection didn't reproduce a retrospective combination's advantage. The evidence supports more testing of conditional exits, and it warns against assuming the edge will persist.</p>
               <p class="paper-meta"><span>18 pages</span><span>Report 4 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
               <div class="links paper-actions">
                 <a class="btn btn-primary" href="assets/papers/momentum-exit-risk-technical-report.pdf">Download PDF ↓</a>
@@ -190,7 +190,7 @@
             <div class="paper-body">
               <p class="kicker">Report 5 · geology and markets</p>
               <h3>From Rock Belts to Share Prices: Himalayan hydropower, Gondwana coal, and their transmission to Indian GDP and equities</h3>
-              <p class="paper-abstract">Gondwana strata contained about 99.58% of India's inventoried geological coal resources as of 1 April 2025, and coal-fired stations generated about 71% of reported electricity in FY2024–25. This research synthesis connects the geology and national accounts to a 71-station Himalayan hydropower case study. Among 5,484 additional seasonal forecast windows, 312 reached at least 90% unavailable capacity within seven days. For seven plants affected by the July 2023 floods, the advance revenue scenario was Rs. 2.82 crore, while reported revenue losses totalled Rs. 111.68 crore over partly longer intervals. Across two coal episodes and two Himalayan disruptions, the equal-weight portfolio of the March 2025 BSE top ten had Nifty 50-adjusted three-session returns between −0.35 and +0.59 percentage points, and all four pointwise 95% forecast intervals included zero. The results are retrospective and descriptive and do not establish causal GDP shares or a uniform equity premium.</p>
+              <p class="paper-abstract">Gondwana strata held about 99.58% of India's inventoried geological coal resources as of 1 April 2025, and coal-fired stations produced about 71% of reported electricity in FY2024–25. This research synthesis connects that geology and the national accounts to a 71-station Himalayan hydropower case study. Of 5,484 additional seasonal forecast windows, 312 reached at least 90% unavailable capacity within seven days. For seven plants hit by the July 2023 floods, the advance revenue scenario came to Rs. 2.82 crore, while reported revenue losses totalled Rs. 111.68 crore over partly longer intervals. In two coal episodes and two Himalayan disruptions, the equal-weight portfolio of the March 2025 BSE top ten had Nifty 50-adjusted three-session returns between −0.35 and +0.59 percentage points, and all four pointwise 95% forecast intervals included zero. The results are retrospective and descriptive; they don't establish causal GDP shares or a uniform equity premium.</p>
               <p class="paper-meta"><span>37 pages</span><span>Report 5 · v1.0</span><span>December 2026</span><span>CC BY 4.0</span></p>
               <div class="links paper-actions">
                 <a class="btn btn-primary" href="assets/papers/rock-belts-to-share-prices-technical-report.pdf">Download PDF ↓</a>
@@ -214,7 +214,7 @@
         </div>
 
         <aside class="author-note reveal" aria-label="About me">
-          <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali &mdash; where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th &mdash; and 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major &mdash; mathematics, statistics, or computational finance, depending on the college &mdash; alongside a minor or dual major in geology or earth sciences.</p>
+          <p><strong>About me.</strong> I'm Omar. I'm from Mumbai. I finished 12th grade at Ryan International School, Kandivali, where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th. Before that, I finished 10th grade at Ashok Academy. I'm aiming for a quantitative-finance-oriented major (mathematics, statistics, or computational finance, depending on the college), with a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.</p>
         </aside>
       </div>
     </section>
